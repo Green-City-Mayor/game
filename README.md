@@ -4,6 +4,17 @@
 - Clone master branch into a local repository
 - From the Unity Hub homepage, click "Add"->"Add Project From Disk" and select the folder in which you cloned the Repo
 
+# Run on Windows
+
+Close the Unity editor first. The editor and a build cannot use the project at the same time. Install the Unity version named in `ProjectSettings/ProjectVersion.txt` (2022.3.62f3).
+
+- Double-click `build.bat`, or run it from the repo root. It builds `Build\Windows\GreenCityMayor.exe` and starts the game. The first build after a WebGL build reimports assets and takes longer.
+- Double-click `play.bat` to start the last Windows build without rebuilding.
+- `package.bat` builds the WebGL player and writes an itch.io zip under `Build\`. It does not upload.
+- `scripts\open-unity.ps1` opens this project in the editor so you can press Play there.
+
+Built files stay under `Build\`, which is gitignored.
+
 # How To Play:
 - Every turn, you will be given a number of actions based on your city's population. You can use these actions to buy policies at the existing buildings
 or you can build something new in one of the empty plots.
