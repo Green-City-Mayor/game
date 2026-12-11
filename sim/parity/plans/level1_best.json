@@ -1,0 +1,126 @@
+{
+ "level": "Level1",
+ "turns": 26,
+ "actions": [
+  {
+   "turn": 1,
+   "type": "tax",
+   "target": "Resident",
+   "value": 0.2
+  },
+  {
+   "turn": 1,
+   "type": "tax",
+   "target": "Business",
+   "value": 0.0
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "E-BikeServiceFunding"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "SolarRoofingMandate"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete 1/PlotManager",
+   "project": "Garden"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "BusinessApplianceReplacementMandate"
+  },
+  {
+   "turn": 4,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "BikeLaneMandate"
+  },
+  {
+   "turn": 6,
+   "type": "start",
+   "target": "City/Concrete/Concrete 1/PlotManager",
+   "project": "IntercroppingIncentive"
+  },
+  {
+   "turn": 11,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "ImprovedHomeInsulationMandate"
+  },
+  {
+   "turn": 16,
+   "type": "tax",
+   "target": "Resident",
+   "value": 0.8
+  },
+  {
+   "turn": 16,
+   "type": "tax",
+   "target": "Business",
+   "value": 0.6
+  },
+  {
+   "turn": 16,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "ElectricVehicleChargingStationRequirement"
+  },
+  {
+   "turn": 16,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "GovernmentandEconomicsEducationRequirement"
+  },
+  {
+   "turn": 16,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "BusinessApplianceReplacementCredit"
+  },
+  {
+   "turn": 18,
+   "type": "start",
+   "target": "City/Concrete/Concrete 2/PlotManager",
+   "project": "WindEnergyPlant"
+  },
+  {
+   "turn": 20,
+   "type": "start",
+   "target": "City/Concrete/Concrete 3/PlotManager",
+   "project": "GrassPark"
+  },
+  {
+   "turn": 21,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "SolarPowerTaxCredit"
+  },
+  {
+   "turn": 21,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "ElectricVehicleTaxCredit"
+  },
+  {
+   "turn": 23,
+   "type": "start",
+   "target": "City/Concrete/Concrete 2/PlotManager",
+   "project": "WildlifeDeterrents"
+  },
+  {
+   "turn": 26,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "EnergyEfficientLightingMandate"
+  }
+ ]
+}

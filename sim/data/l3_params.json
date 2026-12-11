@@ -1,0 +1,26 @@
+{
+  "_comment": "Level 3 parameters. Read by sim/greencity/level3.py AND by Assets/Editor/Level3Setup.cs (which writes them into the Level3 scene). Change here, then run scripts/setup-level3.ps1 and scripts/check-parity.ps1. See docs/design/LEVEL3.md.",
+
+  "max_turns": 40,
+  "start_money": 25000000,
+  "start_population": 25000,
+  "start_awareness": 15,
+  "start_marine_health": 50,
+  "budget": 10000,
+  "lose_population_below": 20000,
+  "max_population": 600000,
+  "income_per_turn": 45,
+
+  "car_int": 2.0,
+  "base_transit": 0.10,
+  "base_active": 0.10,
+  "bld_int": 1.0,
+  "elec_int": 1.0,
+  "ind_int": 0.8,
+  "embodied_per_million": 2.0,
+  "ocean_runoff_per_k": 0.02,
+  "ocean_base_recovery": 1.0,
+
+  "grade_a": 0.40,
+  "grade_b": 0.55
+}

@@ -1,0 +1,3357 @@
+{
+  "unityVersion": "2022.3.19f1",
+  "assets": [
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Boardwalk.asset",
+      "name": "Boardwalk",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Boardwalk",
+        "description": "Iconic wooden walkway with shops. Increases tourism and local pride.",
+        "turns": 6,
+        "cost": 9000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 5
+            },
+            {
+              "Key": "Awareness",
+              "Value": -5
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 10
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 15
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": -8
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "Boardwalk",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/Boardwalk.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset",
+      "name": "Business",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Business",
+        "description": "",
+        "turns": 0,
+        "cost": 0,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "Business",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/Business.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/BusStationNetwork.asset",
+      "name": "BusStationNetwork",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Bus Station Network",
+        "description": "Establishes a city-wide transit web to reduce car dependency.",
+        "turns": 10,
+        "cost": 15000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -12
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "BusStation",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/BusStation.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/CoralBed.asset",
+      "name": "CoralBed",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Coral Bed",
+        "description": "Mitigate coastal erosion by growing new reefs.",
+        "turns": 4,
+        "cost": 2000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 1
+            },
+            {
+              "Key": "Awareness",
+              "Value": 2
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 7
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "CoralBed",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/CoralBed.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/DesalinationPlant.asset",
+      "name": "DesalinationPlant",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Desalination Plant",
+        "description": "Provides water. Creates salty brine waste.",
+        "turns": 12,
+        "cost": 25000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 15
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 5
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 8
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": -6
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "DesalinationPlant",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/DesalinationPlant.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset",
+      "name": "EmptyOceanPlot",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Empty Ocean Plot",
+        "description": "",
+        "turns": 0,
+        "cost": 0,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": []
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "OceanPlot",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/OceanPlot.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset",
+      "name": "EmptyPlot",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Empty Plot",
+        "description": "",
+        "turns": 0,
+        "cost": 0,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": []
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "EmptyPlot",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/EmptyPlot.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Garden.asset",
+      "name": "Garden",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Garden",
+        "description": "Creates a community garden for the city.",
+        "turns": 4,
+        "cost": 3000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "CommunityGarden",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/CommunityGarden.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset",
+      "name": "Government",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Government",
+        "description": "",
+        "turns": 0,
+        "cost": 0,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "Government",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/Government.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/GrassPark.asset",
+      "name": "GrassPark",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Grass Park",
+        "description": "Provides public green space for recreation and natural cooling.",
+        "turns": 8,
+        "cost": 5000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "GrassyPark",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/GrassyPark.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/KelpForest.asset",
+      "name": "KelpForest",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Kelp Forest",
+        "description": "Fast-growing underwater canopy that sinks carbon and buffers storm surges.",
+        "turns": 4,
+        "cost": 2500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -12
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 15
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": null,
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/MarineResearchCenter.asset",
+      "name": "MarineResearchCenter",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Marine Research Center",
+        "description": "Hub for ocean science and awareness.",
+        "turns": 8,
+        "cost": 12000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -3
+            },
+            {
+              "Key": "Awareness",
+              "Value": 10
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 8
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 10
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "MarineResearch",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/MarineResearch.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/NuclearEnergyPlant.asset",
+      "name": "NuclearEnergyPlant",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Nuclear Energy Plant",
+        "description": "Deploys high-output, zero-emission power for massive city needs.",
+        "turns": 13,
+        "cost": 25000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -20
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "NuclearEnergyPlant",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/NuclearEnergyPlant.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/OffshoreWindFarm.asset",
+      "name": "OffshoreWindFarm",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Offshore Wind Farm",
+        "description": "Captures high-velocity sea winds to generate massive renewable energy.",
+        "turns": 10,
+        "cost": 25000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -20
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": -8
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "OffshoreWindFarm",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/OffshoreWindFarm.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ParkingLot.asset",
+      "name": "ParkingLot",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Parking Lot",
+        "description": "Supports car-based commerce at the cost of higher urban heat.",
+        "turns": 3,
+        "cost": 3000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "Parking Lot",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/Parking Lot.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/PlasticRecovery.asset",
+      "name": "PlasticRecovery",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Plastic Recovery",
+        "description": "Facility to filter microplastics from runoff.",
+        "turns": 8,
+        "cost": 4000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 2
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 12
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "PlasticRecovery",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/PlasticRecovery.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset",
+      "name": "Residential",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Residential",
+        "description": "",
+        "turns": 0,
+        "cost": 0,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "Residential",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/Residential.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset",
+      "name": "School",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "School",
+        "description": "",
+        "turns": 0,
+        "cost": 0,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "School",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/School.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/SeagrassMeadow.asset",
+      "name": "SeagrassMeadow",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Seagrass Meadow",
+        "description": "Vital marine nursery that filters water and stabilizes the seafloor.",
+        "turns": 3,
+        "cost": 1500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 12
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": null,
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/SolarEnergyPlant.asset",
+      "name": "SolarEnergyPlant",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Solar Energy Plant",
+        "description": "Harvests renewable sunlight to power a clean, sustainable grid.",
+        "turns": 8,
+        "cost": 15000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -15
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "SolarEnergyPlant",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/SolarEnergyPlant.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Stadium.asset",
+      "name": "Stadium",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Stadium",
+        "description": "Creates a stadium for the city.",
+        "turns": 5,
+        "cost": 25000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 7
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "Stadium",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/Stadium.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Subway.asset",
+      "name": "Subway",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Subway",
+        "description": "Moves thousands efficiently to slash road congestion and carbon.",
+        "turns": 15,
+        "cost": 30000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -25
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "SubwayStation",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/SubwayStation.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/SustainableFishery.asset",
+      "name": "SustainableFishery",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Sustainable Fishery",
+        "description": "Regulated fishing zone for long-term yields. Regenerative principles.",
+        "turns": 5,
+        "cost": 5000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -2
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 8
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "SustainableFishery",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/SustainableFishery.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ThemePark.asset",
+      "name": "ThemePark",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Theme Park",
+        "description": "Creates a government funded theme park for the city.",
+        "turns": 3,
+        "cost": 13000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 5
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "ThemePark",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/ThemePark.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WaterPark.asset",
+      "name": "WaterPark",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Water Park",
+        "description": "A high-energy recreation hub. Requires massive water and power.",
+        "turns": 10,
+        "cost": 18000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 18
+            },
+            {
+              "Key": "Awareness",
+              "Value": -2
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 12
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 10
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": -10
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "WaterPark",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/WaterPark.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WaveEnergyHarvesting.asset",
+      "name": "WaveEnergyHarvesting",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Wave Energy Harvesting",
+        "description": "Converts ocean kinetic energy into a consistent, clean power supply.",
+        "turns": 4,
+        "cost": 22000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -15
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 6
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": -8
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "WaveHarvesting",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/WaveHarvesting.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WindEnergyPlant.asset",
+      "name": "WindEnergyPlant",
+      "type": "BuildingProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Wind Energy Plant",
+        "description": "Creates a wind energy plant which serves as a green alternative source of energy for the city.",
+        "turns": 5,
+        "cost": 8000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -10
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "prefab": {
+          "name": "WindEnergyPlant",
+          "type": "GameObject",
+          "path": "Assets/_/Prefabs/Buildings/PlotBuildings/WindEnergyPlant.prefab"
+        },
+        "constructionPhases": []
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/BusinessApplianceReplacementCredit.asset",
+      "name": "BusinessApplianceReplacementCredit",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Business Appliance Replacement Credit",
+        "description": "Provides businesses with a tax refund for replacing old and inefficient appliances.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 600000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -7
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 2
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/BusinessApplianceReplacementMandate.asset",
+      "name": "BusinessApplianceReplacementMandate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Business Appliance Replacement Mandate",
+        "description": "Requires businesses to replace old and inefficient appliances.",
+        "turns": 10,
+        "cost": 1000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -3
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/CircularPackagingGrant.asset",
+      "name": "CircularPackagingGrant",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Circular Packaging Grant",
+        "description": "Funds for businesses switching to seaweed-based packaging. ",
+        "turns": 5,
+        "cost": 2500000,
+        "costPerTurn": 500000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 8
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 8
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 10
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/Eco-Hotel.asset",
+      "name": "Eco-Hotel",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Eco-Hotel",
+        "description": "Credits for zero-waste and water-efficient tourist lodging.",
+        "turns": 6,
+        "cost": 0,
+        "costPerTurn": 400000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -10
+            },
+            {
+              "Key": "Awareness",
+              "Value": 5
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 15
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 8
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/SustainableSeafoodCert.asset",
+      "name": "SustainableSeafoodCert",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Sustainable Seafood Cert",
+        "description": "Tax breaks for restaurants using responsibly caught local fish.",
+        "turns": 4,
+        "cost": 0,
+        "costPerTurn": 250000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -2
+            },
+            {
+              "Key": "Awareness",
+              "Value": 5
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 10
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 12
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/TourismImpactFee.asset",
+      "name": "TourismImpactFee",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Tourism Impact Fee",
+        "description": "A $5/night stay fee to fund coral reef restoration.",
+        "turns": 4,
+        "cost": 0,
+        "costPerTurn": -150000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -8
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 5
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/BusStationNetwork/ElectricBusses.asset",
+      "name": "ElectricBusses",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Electric Busses",
+        "description": "Upgrades busses to electric busses.",
+        "turns": 5,
+        "cost": 2000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "BusStationNetwork",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/BusStationNetwork.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Garden/IntercroppingIncentive.asset",
+      "name": "IntercroppingIncentive",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Intercropping Incentive",
+        "description": "Incentivise locals to implement intercropping in their land, which increases resource efficiency and promotes soil health in a sustainable manner.",
+        "turns": 2,
+        "cost": 0,
+        "costPerTurn": 30000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -3
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Garden",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Garden.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/BeachRestorationFund.asset",
+      "name": "BeachRestorationFund",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Beach Restoration Fund",
+        "description": "Annual budget for cleaning sand and fortifying natural dunes.",
+        "turns": 3,
+        "cost": 0,
+        "costPerTurn": 200000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 2
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 8
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 5
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 5
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/BikeLaneMandate.asset",
+      "name": "BikeLaneMandate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Bike Lane Mandate",
+        "description": "Requires roads to add bike lanes.",
+        "turns": 2,
+        "cost": 500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -3
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [
+          {
+            "name": "E-BikeServiceFunding",
+            "type": "PolicyProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/E-Bikeservicefunding.asset"
+          }
+        ],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/BoardofEnvironmentalAwareness.asset",
+      "name": "BoardofEnvironmentalAwareness",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Board of Environmental Awareness",
+        "description": "Creates and funds a panel in the city hall tasked to promote awareness of the state of the global climate.",
+        "turns": 8,
+        "cost": 0,
+        "costPerTurn": 2000000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -7
+            },
+            {
+              "Key": "Awareness",
+              "Value": 30
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/CoastalManagedRetreat.asset",
+      "name": "CoastalManagedRetreat",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Coastal Managed Retreat",
+        "description": "Strategic relocation of infrastructure away from rising sea levels.",
+        "turns": 12,
+        "cost": 15000000,
+        "costPerTurn": 200000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 5
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 5
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -5
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 10
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/E-Bikeservicefunding.asset",
+      "name": "E-BikeServiceFunding",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "E-Bike Service Funding",
+        "description": "Funds E-Bike rental companies, enabling them to increase their coverage of the city.",
+        "turns": 3,
+        "cost": 1500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -3
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/ElectricVehicleChargingStationRequirement.asset",
+      "name": "ElectricVehicleChargingStationRequirement",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Electric Vehicle Charging Station Requirement",
+        "description": "A government effort to increase the number of EV charging stations in the city.",
+        "turns": 5,
+        "cost": 2500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [
+          {
+            "name": "ElectricVehicleTaxCredit",
+            "type": "PolicyProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/ElectricVehicleTaxCredit.asset"
+          }
+        ],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/ElectricVehicleTaxCredit.asset",
+      "name": "ElectricVehicleTaxCredit",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Electric Vehicle Tax Credit",
+        "description": "Offers a tax rebate to electric vehicle owners.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 500000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -7
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/MarineProtectedArea.asset",
+      "name": "MarineProtectedArea",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Marine Protected Area",
+        "description": "\"Designates \"\"no-build\"\" zones to restore reef biodiversity.\"",
+        "turns": 8,
+        "cost": 2000000,
+        "costPerTurn": 150000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 5
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 5
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -8
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 20
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/WalkableCityInitiative.asset",
+      "name": "WalkableCityInitiative",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Walkable City Initiative",
+        "description": "Enacts several major efforts to make the city more walkable, including restricting car use on certain streets and increased sidewalk coverage.",
+        "turns": 8,
+        "cost": 10000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -8
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/GrassPark/PublicPlayground.asset",
+      "name": "PublicPlayground",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Public Playground",
+        "description": "Adds a public playground to the park.",
+        "turns": 2,
+        "cost": 0,
+        "costPerTurn": 50000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "GrassPark",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/GrassPark.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/NuclearEnergyPlant/NuclearEnergySafetyPlan.asset",
+      "name": "NuclearEnergySafetyPlan",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Nuclear Energy Safety Plan",
+        "description": "Enacts efforts to reduce the risk of nuclear energy and to educate citizens on the safety of nuclear energy.",
+        "turns": 8,
+        "cost": 0,
+        "costPerTurn": 500000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 10
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "NuclearEnergyPlant",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/NuclearEnergyPlant.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/ParkingLot/Cool&PermeablePavement.asset",
+      "name": "Cool&PermeablePavement",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Cool & Permeable Pavement",
+        "description": "Reduces the negative impacts of the parking lot by upgrading it with new pavement that reflects light and allows stormwater to flow through it.",
+        "turns": 3,
+        "cost": 0,
+        "costPerTurn": 100000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -4
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "ParkingLot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ParkingLot.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/Electrificationincentive.asset",
+      "name": "ElectrificationIncentive",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Electrification incentive",
+        "description": "Grants for capping methane gas lines to switch to clean power.",
+        "turns": 5,
+        "cost": 4000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -7
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 3
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/EnergyEfficientLightingMandate.asset",
+      "name": "EnergyEfficientLightingMandate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Energy Efficient Lighting Mandate",
+        "description": "Requires property owners to swap to energy efficient lighting.",
+        "turns": 10,
+        "cost": 1000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -4
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/GreywaterSubsidy.asset",
+      "name": "GreywaterSubsidy",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Greywater Subsidy",
+        "description": "Funds for home systems that reuse sink water for toilets.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 400000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -1
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 5
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 8
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/HomeApplianceReplacementCredit.asset",
+      "name": "HomeApplianceReplacementCredit",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Home Appliance Replacement Credit",
+        "description": "Provides homeowners with a tax refund for replacing old and inefficient appliances.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 400000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/ImprovedHomeInsulationMandate.asset",
+      "name": "ImprovedHomeInsulationMandate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Improved Home Insulation Mandate",
+        "description": "Requires new built homes to have improved, more energy efficient insulation.",
+        "turns": 10,
+        "cost": 2000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -6
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/Low-FlowMandate.asset",
+      "name": "Low-FlowMandate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Low-Flow Mandate",
+        "description": "Requires efficient fixtures in all residential properties.",
+        "turns": 8,
+        "cost": 1500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -1
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 6
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/ResidentOnlyHomeownership.asset",
+      "name": "ResidentOnlyHomeownership",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Residents Only Homeownership",
+        "description": "Requires homeowners in the city to be residents in the city for at least a few months a year. This reduces the city’s dependency on new housing by ensuring that demand for homes is only fueled by residents.",
+        "turns": 5,
+        "cost": 8000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 30
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 4
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -4
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/SolarPowerTaxCredit.asset",
+      "name": "SolarPowerTaxCredit",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Solar Power Tax Credit",
+        "description": "Encourages residential homes to switch to solar, decreasing the CO2 from households.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 500000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -7
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/SolarRoofingMandate.asset",
+      "name": "SolarRoofingMandate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Solar Roofing Mandate",
+        "description": "Requires new built homes to include solar power infrastructure.",
+        "turns": 10,
+        "cost": 1500000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/XeriscapingRebate.asset",
+      "name": "XeriscapingRebate",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Xeriscaping Rebate",
+        "description": "Cash back for replacing lawns with native, salt-tolerant plants.",
+        "turns": 4,
+        "cost": 0,
+        "costPerTurn": 300000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -2
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 4
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 5
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/DietandNutritionEducationRequirement.asset",
+      "name": "DietandNutritionEducationRequirement",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Diet and Nutrition Education Requirement",
+        "description": "Adds a requirement in the city�s schools to educate students on healthy and sustainable eating habits.",
+        "turns": 5,
+        "cost": 5000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 15
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/EnvironmentalEducationRequirement.asset",
+      "name": "EnvironmentalEducationRequirement",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Environmental Education Requirement",
+        "description": "Adds a requirement in the city�s schools to educate students on ecology and environmental science.",
+        "turns": 5,
+        "cost": 7000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 20
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/GenderEqualityinEducationAct.asset",
+      "name": "GenderEqualityinEducationAct",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Gender Equality in Education Act",
+        "description": "Enacts laws to promote gender equality in schools.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 500000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 20
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/GovernmentandEconomicsEducationRequirement.asset",
+      "name": "GovernmentandEconomicsEducationRequirement",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Government and Economics Education Requirement",
+        "description": "Adds a requirement in the city�s schools to educate students on economics and the structure of the government.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 600000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 15
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/MarineBiologyK-12.asset",
+      "name": "MarineBiologyK-12",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Marine Biology K-12",
+        "description": "Mandatory curriculum focused on local coastal science.",
+        "turns": 5,
+        "cost": 0,
+        "costPerTurn": 500000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 20
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 5
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/Plant-BasedCafeteria.asset",
+      "name": "Plant-BasedCafeteria",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Plant-Based Cafeteria",
+        "description": "Shifts school menus to low-carbon, plant-based diets.",
+        "turns": 4,
+        "cost": 800000,
+        "costPerTurn": 100000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -15
+            },
+            {
+              "Key": "Awareness",
+              "Value": 10
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 4
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -1
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 5
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/YouthClimateSummit.asset",
+      "name": "YouthClimateSummit",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Youth Climate Summit",
+        "description": "Student-led forum for pitching green policies to the city.",
+        "turns": 5,
+        "cost": 300000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -2
+            },
+            {
+              "Key": "Awareness",
+              "Value": 10
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 6
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "OceanHealth",
+              "Value": 3
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Stadium/LEEDCertification.asset",
+      "name": "LEEDCertification",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "LEED Certification",
+        "description": "Supports efforts to make the stadium in line with LEED standards. This includes improvements to energy efficiency and an increase in use of energy efficient materials.",
+        "turns": 5,
+        "cost": 5000000,
+        "costPerTurn": 0,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -6
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 1
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Stadium",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Stadium.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Subway/IncreasedSubwayFunding.asset",
+      "name": "IncreasedSubwayFunding",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Increased Subway Funding",
+        "description": "Additional funding allows for free rides for residents of the city.",
+        "turns": 7,
+        "cost": 0,
+        "costPerTurn": 2000000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -10
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "Subway",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Subway.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/ThemePark/Eco-ThemedAttractions.asset",
+      "name": "Eco-ThemedAttractions",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Eco-Themed Attractions",
+        "description": "Offer an incentive for the theme park to open an attraction or exhibit that educates visitors about local environmental issues and solutions.",
+        "turns": 2,
+        "cost": 0,
+        "costPerTurn": 100000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -1
+            },
+            {
+              "Key": "Awareness",
+              "Value": 15
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 2
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "ThemePark",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ThemePark.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityProjects/Policies/WindEnergyPlant/WildlifeDeterrents.asset",
+      "name": "WildlifeDeterrents",
+      "type": "PolicyProjectSO",
+      "baseType": "CityProjectSO",
+      "fields": {
+        "displayName": "Wildlife Deterrents",
+        "description": "Uses sensors and ultrasonic devices to reduce the harm caused on local wildlife. The reduced damage from injured animals also increases efficiency.",
+        "turns": 3,
+        "cost": 0,
+        "costPerTurn": 30000,
+        "yields": {
+          "_serializedList": [
+            {
+              "Key": "CO2",
+              "Value": -3
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            }
+          ]
+        },
+        "unlocks": [],
+        "buildingProject": {
+          "name": "WindEnergyPlant",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WindEnergyPlant.asset"
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityEvents/Building/Earthquake.asset",
+      "name": "Earthquake",
+      "type": "BuildingEventSO",
+      "baseType": "CityEventSO",
+      "fields": {
+        "eventName": "Earthquake",
+        "eventDescription": "Earthquake affects all buildings and in-flight construction. Remove completed building policies. Reduce progress rate for in-flight construction. Up to $1,000,000 in repair costs.",
+        "resourceChange": {
+          "_serializedList": [
+            {
+              "Key": "Money",
+              "Value": -1000000
+            },
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 2
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -0.5
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "Population",
+              "Value": -2000
+            }
+          ]
+        },
+        "revenueModifier": {
+          "_serializedList": []
+        },
+        "globalProgressModifer": {
+          "value": 1,
+          "time": 0
+        },
+        "eventWeights": {
+          "constantOverride": 0.02,
+          "co2": 0,
+          "awareness": 0,
+          "resHap": 0,
+          "busHap": 0
+        },
+        "targetBuildings": [],
+        "maxBuildings": 4,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "disableDurration": 3,
+        "removeActivePolicy": false,
+        "removeCompletedPolicy": false,
+        "damageType": "Rubble",
+        "animationPrefab": null,
+        "animateOnBuilding": false
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityEvents/Building/Mass Flooding.asset",
+      "name": "Mass Flooding",
+      "type": "BuildingEventSO",
+      "baseType": "CityEventSO",
+      "fields": {
+        "eventName": "Mass Flooding",
+        "eventDescription": "Extreme weather event damages infrastructure and property. Up to $1,000,000 in repair costs.",
+        "resourceChange": {
+          "_serializedList": [
+            {
+              "Key": "Money",
+              "Value": -1000000
+            },
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 1
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -0.3
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -0.3
+            },
+            {
+              "Key": "Population",
+              "Value": -2000
+            }
+          ]
+        },
+        "revenueModifier": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "value": 1.1,
+                "time": 5
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "value": 1.2,
+                "time": 5
+              }
+            }
+          ]
+        },
+        "globalProgressModifer": {
+          "value": 0.9,
+          "time": 5
+        },
+        "eventWeights": {
+          "constantOverride": 0,
+          "co2": 1,
+          "awareness": -0.2,
+          "resHap": 0,
+          "busHap": 0
+        },
+        "targetBuildings": [],
+        "maxBuildings": 3,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "disableDurration": 3,
+        "removeActivePolicy": true,
+        "removeCompletedPolicy": false,
+        "damageType": "Flood",
+        "animationPrefab": null,
+        "animateOnBuilding": false
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityEvents/Building/Obstructionist Citizen Group.asset",
+      "name": "Obstructionist Citizen Group",
+      "type": "BuildingEventSO",
+      "baseType": "CityEventSO",
+      "fields": {
+        "eventName": "Obstructionist Citizen Group",
+        "eventDescription": "A group funded by outside interests opposes all new renewable energy developments and policies",
+        "resourceChange": {
+          "_serializedList": [
+            {
+              "Key": "Money",
+              "Value": 0
+            },
+            {
+              "Key": "CO2",
+              "Value": 5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 0
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -0.1
+            },
+            {
+              "Key": "Population",
+              "Value": 0
+            }
+          ]
+        },
+        "revenueModifier": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "value": 0.9,
+                "time": 4
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "value": 0.9,
+                "time": 5
+              }
+            }
+          ]
+        },
+        "globalProgressModifer": {
+          "value": 0.9,
+          "time": 5
+        },
+        "eventWeights": {
+          "constantOverride": 0,
+          "co2": -0.2,
+          "awareness": -0.8,
+          "resHap": -0.6,
+          "busHap": -1
+        },
+        "targetBuildings": [],
+        "maxBuildings": 2,
+        "progressModifier": {
+          "value": 0.9,
+          "time": 3
+        },
+        "disableDurration": 0,
+        "removeActivePolicy": false,
+        "removeCompletedPolicy": false,
+        "damageType": "None",
+        "animationPrefab": null,
+        "animateOnBuilding": false
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityEvents/Citizens Assembly on Resilience.asset",
+      "name": "Citizens Assembly on Resilience",
+      "type": "CityEventSO",
+      "baseType": "CityEventSO",
+      "fields": {
+        "eventName": "Citizens Assembly on Resilience",
+        "eventDescription": "A group of local delegates is convened to prioritize funding that builds resilience over increased housing assistance",
+        "resourceChange": {
+          "_serializedList": [
+            {
+              "Key": "Money",
+              "Value": 0
+            },
+            {
+              "Key": "CO2",
+              "Value": -5
+            },
+            {
+              "Key": "Awareness",
+              "Value": 1
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": -0.1
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": -0.2
+            },
+            {
+              "Key": "Population",
+              "Value": -1000
+            }
+          ]
+        },
+        "revenueModifier": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "value": 1.2,
+                "time": 12
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "value": 1.1,
+                "time": 12
+              }
+            }
+          ]
+        },
+        "globalProgressModifer": {
+          "value": 1.1,
+          "time": 5
+        },
+        "eventWeights": {
+          "constantOverride": 0,
+          "co2": 0,
+          "awareness": 0.7,
+          "resHap": 0.4,
+          "busHap": 0
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/CityEvents/Massive Incentive Drop.asset",
+      "name": "Massive Incentive Drop",
+      "type": "CityEventSO",
+      "baseType": "CityEventSO",
+      "fields": {
+        "eventName": "Massive Incentive Drop",
+        "eventDescription": "New state and federal grants totalling 5M to the city.",
+        "resourceChange": {
+          "_serializedList": [
+            {
+              "Key": "Money",
+              "Value": 5000000
+            },
+            {
+              "Key": "CO2",
+              "Value": 0
+            },
+            {
+              "Key": "Awareness",
+              "Value": 1
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 0.5
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 0.7
+            },
+            {
+              "Key": "Population",
+              "Value": 0
+            }
+          ]
+        },
+        "revenueModifier": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "value": 0.8,
+                "time": 10
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "value": 0,
+                "time": 0
+              }
+            }
+          ]
+        },
+        "globalProgressModifer": {
+          "value": 1.1,
+          "time": 10
+        },
+        "eventWeights": {
+          "constantOverride": 0,
+          "co2": 0.4,
+          "awareness": 1,
+          "resHap": 0,
+          "busHap": 0
+        }
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Level3/L3_Bankrupt.asset",
+      "name": "L3_Bankrupt",
+      "type": "ResourceObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "LessThan",
+        "targetValue": 0,
+        "resource": "Money",
+        "text": "Money drops below ${0}",
+        "stringFormat": "N0"
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Level3/L3_BudgetExhausted.asset",
+      "name": "L3_BudgetExhausted",
+      "type": "ResourceObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "LessThanOrEqual",
+        "targetValue": 0,
+        "resource": "CarbonBudget",
+        "text": "Carbon budget runs out ({0} kt left)",
+        "stringFormat": "N0"
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Level3/L3_KeepPopulation.asset",
+      "name": "L3_KeepPopulation",
+      "type": "ResourceObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "GreaterThanOrEqual",
+        "targetValue": 25000,
+        "resource": "Population",
+        "text": "After the last turn, have at least {0} residents",
+        "stringFormat": "N0"
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Level3/L3_OceanCollapsed.asset",
+      "name": "L3_OceanCollapsed",
+      "type": "ResourceObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "LessThanOrEqual",
+        "targetValue": 0,
+        "resource": "MarineHealth",
+        "text": "Ocean health falls to {0}",
+        "stringFormat": "N0"
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Level3/L3_ResidentsLeft.asset",
+      "name": "L3_ResidentsLeft",
+      "type": "ResourceObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "LessThan",
+        "targetValue": 20000,
+        "resource": "Population",
+        "text": "Population falls below {0}",
+        "stringFormat": "N0"
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_AvoidDebt.asset",
+      "name": "Objective_AvoidDebt",
+      "type": "MoneyObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "LessThan",
+        "targetValue": 0
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_ImproveOceanHealth.asset",
+      "name": "Objective_ImproveOceanHealth",
+      "type": "OceanHealthObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "GreaterThanOrEqual",
+        "targetValue": 100
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_PositiveCashFlow.asset",
+      "name": "Objective_PositiveCashFlow",
+      "type": "RevenueObjective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "GreaterThan",
+        "targetValue": 0
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_ReduceCO2.asset",
+      "name": "Objective_ReduceCO2",
+      "type": "CO2Objective",
+      "baseType": "ObjectiveDefinition",
+      "fields": {
+        "comparisonType": "LessThanOrEqual",
+        "targetValue": 0
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Level3/Level_03_Objectives.asset",
+      "name": "Level_03_Objectives",
+      "type": "ObjectivesConfig",
+      "baseType": "ObjectivesConfig",
+      "fields": {
+        "winObjectives": [
+          {
+            "name": "L3_KeepPopulation",
+            "type": "ResourceObjective",
+            "path": "Assets/_/ScriptableObjects/Level3/L3_KeepPopulation.asset"
+          }
+        ],
+        "loseObjectives": [
+          {
+            "name": "L3_Bankrupt",
+            "type": "ResourceObjective",
+            "path": "Assets/_/ScriptableObjects/Level3/L3_Bankrupt.asset"
+          },
+          {
+            "name": "L3_BudgetExhausted",
+            "type": "ResourceObjective",
+            "path": "Assets/_/ScriptableObjects/Level3/L3_BudgetExhausted.asset"
+          },
+          {
+            "name": "L3_OceanCollapsed",
+            "type": "ResourceObjective",
+            "path": "Assets/_/ScriptableObjects/Level3/L3_OceanCollapsed.asset"
+          },
+          {
+            "name": "L3_ResidentsLeft",
+            "type": "ResourceObjective",
+            "path": "Assets/_/ScriptableObjects/Level3/L3_ResidentsLeft.asset"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/Level_01_Objectives.asset",
+      "name": "Level_01_Objectives",
+      "type": "ObjectivesConfig",
+      "baseType": "ObjectivesConfig",
+      "fields": {
+        "winObjectives": [
+          {
+            "name": "Objective_ReduceCO2",
+            "type": "CO2Objective",
+            "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_ReduceCO2.asset"
+          }
+        ],
+        "loseObjectives": [
+          {
+            "name": "Objective_AvoidDebt",
+            "type": "MoneyObjective",
+            "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_AvoidDebt.asset"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/Level_02_Objectives.asset",
+      "name": "Level_02_Objectives",
+      "type": "ObjectivesConfig",
+      "baseType": "ObjectivesConfig",
+      "fields": {
+        "winObjectives": [
+          {
+            "name": "Objective_ImproveOceanHealth",
+            "type": "OceanHealthObjective",
+            "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_ImproveOceanHealth.asset"
+          },
+          {
+            "name": "Objective_ReduceCO2",
+            "type": "CO2Objective",
+            "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_ReduceCO2.asset"
+          }
+        ],
+        "loseObjectives": [
+          {
+            "name": "Objective_AvoidDebt",
+            "type": "MoneyObjective",
+            "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_AvoidDebt.asset"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/_/ScriptableObjects/Objectives/Tutorial_Objectives.asset",
+      "name": "Tutorial_Objectives",
+      "type": "ObjectivesConfig",
+      "baseType": "ObjectivesConfig",
+      "fields": {
+        "winObjectives": [
+          {
+            "name": "Objective_ReduceCO2",
+            "type": "CO2Objective",
+            "path": "Assets/_/ScriptableObjects/Objectives/General/Objective_ReduceCO2.asset"
+          }
+        ],
+        "loseObjectives": []
+      }
+    }
+  ]
+}
