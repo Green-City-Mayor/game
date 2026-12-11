@@ -36,6 +36,8 @@ namespace TooltipSystem
                 layoutElement.enabled = Mathf.Max(contentText.preferredWidth, contentText.preferredWidth) >= layoutElement.preferredWidth;
             }
 
+            // No pointer device in headless/batch runs (and on some touch-less setups).
+            if (Pointer.current == null) { return; }
             Vector2 position = Pointer.current.position.ReadValue();
             var normalizedPosition = new Vector2(position.x / Screen.width, position.y / Screen.height);
             var pivot = CalculatePivot(normalizedPosition);
