@@ -1,0 +1,35 @@
+newmtl grey
+Kd 0.6000 0.6100 0.5800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl steel
+Kd 0.6800 0.7100 0.7400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl charcoal
+Kd 0.1800 0.1900 0.2100
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl yellow
+Kd 0.9400 0.7200 0.1000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cell
+Kd 0.1100 0.1600 0.3400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

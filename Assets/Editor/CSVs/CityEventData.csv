@@ -1,0 +1,15 @@
+Name;Description;Money Change;CO2 Change;Population Change;Awareness Change;Residential Happiness Change;Business Happiness Change;City Progress Modifier (decimal);City Progress Modifier Turns;Res Tax Modifier (decimal);Res Tax Turns;Bus Tax Modifier (decimal);Bus Tax Turns;Effect Buildings;Building Types (comma seperated);Max Buildings Targeted;Disable Duration;Remove Active Policy;Remove Completed Policy;Damage Type;Progress Modifer (decimal);Progress Modifer Turns;Min Turn Count
+Obstructionist Citizen Group;A group funded by outside interests opposes all new renewable energy developments and policies;;5;;;;-0.1;.9;5;0.9;3;0.9;5;1;SolarPlant, NuclearPlant, WindPlant;;;0;0;;;;5
+Massive Incentive Drop;New state and federal grants totalling 5M to the city.;5000000;;;1;0.5;0.7;1.1;10;0.8;10;0;10;0;All;;;0;0;;;;0
+Mass Flooding;Extreme weather event damages infrastructure and property. 2,000,000 to repair, spread over 5 yrs;-2000000;;-2000;1;-0.3;-0.3;.9;5;1.1;5;1.2;5;1;All;;;0;0;Flood;;;5
+Citizens Assembly on Resilience;A group of local delegates is convened to prioritize funding that builds resilience over increased housing assistance;;-5;-1000;1;-0.1;-0.2;1.1;5;1.2;12;1.1;12;0;;;;0;0;None;1.4;10;10
+Earthquake;Earthquake affects all buildings and in-flight construction. Remove completed building policies. Reduce progress rate for in-flight construction.;-2000000;;-2000;2;-0.5;;;;;;;;1;;;;0;0;;;;
+;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;
+;;;;;;;;;;;;;;0;;;;0;0;;;;

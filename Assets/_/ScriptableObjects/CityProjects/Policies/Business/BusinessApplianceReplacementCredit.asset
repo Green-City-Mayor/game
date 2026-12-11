@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988baaad04f3d6a47a572de89d220725, type: 3}
+  m_Name: BusinessApplianceReplacementCredit
+  m_EditorClassIdentifier: 
+  displayName: Business Appliance Replacement Credit
+  description: Provides businesses with a tax refund for replacing old and inefficient
+    appliances.
+  turns: 5
+  cost: 0
+  costPerTurn: 600000
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -7
+    - Key: 3
+      Value: 0
+    - Key: 4
+      Value: 0
+    - Key: 5
+      Value: 2
+  unlocks: []
+  buildingProject: {fileID: 11400000, guid: 3082a5999ed668648893099b859ca1d4, type: 2}

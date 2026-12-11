@@ -1,0 +1,28 @@
+newmtl timber
+Kd 0.6200 0.4500 0.2700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl leaf
+Kd 0.3300 0.6700 0.2800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl terracotta
+Kd 0.7900 0.3700 0.2200
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl grass
+Kd 0.3900 0.5600 0.2800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

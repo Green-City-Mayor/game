@@ -1,0 +1,21 @@
+newmtl concrete
+Kd 0.7700 0.7500 0.6600
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl dark
+Kd 0.1200 0.1800 0.2200
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl roof
+Kd 0.4300 0.2300 0.1800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

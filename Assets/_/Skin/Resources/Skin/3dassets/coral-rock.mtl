@@ -1,0 +1,21 @@
+newmtl basalt
+Kd 0.2300 0.2500 0.2600
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl red
+Kd 0.4900 0.1600 0.1200
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cream
+Kd 0.7900 0.8000 0.7000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

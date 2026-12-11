@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4577126128576138492
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 174602485105652574}
+  - component: {fileID: 7760777054965544826}
+  m_Layer: 0
+  m_Name: CityProjectManager
+  m_TagString: Untagged
+  m_Icon: {fileID: -5397416234189338067, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &174602485105652574
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4577126128576138492}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7760777054965544826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4577126128576138492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707bda6ffae3bd246885bfc98ed81c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  defaultPolicies:
+    _serializedList:
+    - Key: {fileID: 11400000, guid: 6606c190f9c596143a2fd1420443e899, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 9722fc1b795449442b3888764459833a, type: 2}
+      - {fileID: 11400000, guid: 20ffca80fbb72564a9c2e9fafac90330, type: 2}
+      - {fileID: 11400000, guid: e6539b9f001ba6a4fa01788b157ab954, type: 2}
+      - {fileID: 11400000, guid: bad4f16259acc5f4989cc8412dfd9658, type: 2}
+      - {fileID: 11400000, guid: 5b81d025f1bd997429d80d9bb7a7cd2d, type: 2}
+      - {fileID: 11400000, guid: 7cf1431bfc146d4408819eb3e255d424, type: 2}
+      - {fileID: 11400000, guid: 5a875a33bf65e144cbadcedf12651366, type: 2}
+      - {fileID: 11400000, guid: 81d806880a60d9b4db7e377bc3702da9, type: 2}
+      - {fileID: 11400000, guid: 003b7f9738bcb644495faba8287dcc58, type: 2}
+      - {fileID: 11400000, guid: 064e6ac3388800d4d8616c28254b78e4, type: 2}
+    - Key: {fileID: 11400000, guid: 25f16e64c7b5fd34f83b23495ec9e0aa, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 0029b391001bdd64a8afe50908265b8b, type: 2}
+      - {fileID: 11400000, guid: ced5230c24854534589c5669ddbb58be, type: 2}
+      - {fileID: 11400000, guid: cbe9679bb56d79243834ad2ad8b30352, type: 2}
+      - {fileID: 11400000, guid: fd4dd98e0273130458f08a3e71d8d4af, type: 2}
+      - {fileID: 11400000, guid: db6d34e7897827f4898d13d8eb123d4e, type: 2}
+      - {fileID: 11400000, guid: bb3d3e87af9f4a240a438f88b4a181cb, type: 2}
+    - Key: {fileID: 11400000, guid: 3082a5999ed668648893099b859ca1d4, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 1ae7a4d7e26d1934a9223f693fc3aca9, type: 2}
+      - {fileID: 11400000, guid: ea7e56c9af745054fa757f8a87143ac0, type: 2}
+    - Key: {fileID: 11400000, guid: 3fa2a486cab22e342b4c9a4b2f6908fd, type: 2}
+      Value:
+      - {fileID: 11400000, guid: f25aa414ae996684f856dcf82b1652e3, type: 2}
+      - {fileID: 11400000, guid: 94664e2272786124b897c9f2257ddb6c, type: 2}
+      - {fileID: 11400000, guid: 5373f50e9db2475478c9417acf298474, type: 2}
+      - {fileID: 11400000, guid: 85f28b3ee77267c4f993653358e32fef, type: 2}
+      - {fileID: 11400000, guid: 4aadf7e2618cd684fa29844b8beaf6ce, type: 2}
+      - {fileID: 11400000, guid: 31413768572e5454ab6dfed37c715493, type: 2}
+    - Key: {fileID: 11400000, guid: 5819fafbdd3f966428481372f3585192, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 792cd7e97cd75d640b81cfc71054fc18, type: 2}
+      - {fileID: 11400000, guid: 9dfb814107305e844a79dc789550cd6b, type: 2}
+      - {fileID: 11400000, guid: 2ea35a09ef442774d9f11bce04f0a3bf, type: 2}
+      - {fileID: 11400000, guid: e8f918123480fea4c9bc0e463fb6fc74, type: 2}
+    - Key: {fileID: 11400000, guid: 9722fc1b795449442b3888764459833a, type: 2}
+      Value:
+      - {fileID: 11400000, guid: b6dbbaa0a591fb748827d2a316fa8c64, type: 2}
+    - Key: {fileID: 11400000, guid: 20ffca80fbb72564a9c2e9fafac90330, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 34670f9d7adb7a54092c70c673a6fdc0, type: 2}
+    - Key: {fileID: 11400000, guid: e6539b9f001ba6a4fa01788b157ab954, type: 2}
+      Value:
+      - {fileID: 11400000, guid: e85df06464c294647a84fd95d1b5e7ce, type: 2}
+    - Key: {fileID: 11400000, guid: bad4f16259acc5f4989cc8412dfd9658, type: 2}
+      Value:
+      - {fileID: 11400000, guid: f94aaea5bbcaf3945aeecf0fd7034cb3, type: 2}
+    - Key: {fileID: 11400000, guid: 5b81d025f1bd997429d80d9bb7a7cd2d, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 7020695336768e54d9753088a479e9f4, type: 2}
+    - Key: {fileID: 11400000, guid: 5a875a33bf65e144cbadcedf12651366, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 7e3ba00da5879ab4c8b5e8bff63575f2, type: 2}
+    - Key: {fileID: 11400000, guid: 81d806880a60d9b4db7e377bc3702da9, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 2bd9166d02e7f2d4b8b84212effa10d8, type: 2}
+    - Key: {fileID: 11400000, guid: 003b7f9738bcb644495faba8287dcc58, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 41b8ef8b12e8112488f07bf7886b2839, type: 2}
+    - Key: {fileID: 11400000, guid: 064e6ac3388800d4d8616c28254b78e4, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 37e89cc2f4fb16449a51dfa679af0158, type: 2}
+  <NonDestructableBuildings>k__BackingField:
+  - {fileID: 11400000, guid: 6606c190f9c596143a2fd1420443e899, type: 2}
+  - {fileID: 11400000, guid: cbbae7dbebdf33c48a9e0ed81bd8d320, type: 2}
+  - {fileID: 11400000, guid: 3082a5999ed668648893099b859ca1d4, type: 2}
+  - {fileID: 11400000, guid: 3fa2a486cab22e342b4c9a4b2f6908fd, type: 2}
+  - {fileID: 11400000, guid: 25f16e64c7b5fd34f83b23495ec9e0aa, type: 2}
+  - {fileID: 11400000, guid: 5819fafbdd3f966428481372f3585192, type: 2}

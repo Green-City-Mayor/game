@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3940163687232847611
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7582337280198573891}
+  m_Layer: 0
+  m_Name: Earthquake BusStation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7582337280198573891
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3940163687232847611}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5058120305253660296}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &663963055353044346
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7582337280198573891}
+    m_Modifications:
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -26.13684
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 19.28
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7173339
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.12103399
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.11415653
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.6765731
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 1.099
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -19.124
+      objectReference: {fileID: 0}
+    - target: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -86.835
+      objectReference: {fileID: 0}
+    - target: {fileID: 7315437679610866940, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+      propertyPath: m_Name
+      value: 'BusStation (Missing Prefab with guid: 7ac2f8fbb075fb246b2b1da1569f1c84)'
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+--- !u!4 &5058120305253660296 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 468431615822751864, guid: 7ac2f8fbb075fb246b2b1da1569f1c84, type: 3}
+  m_PrefabInstance: {fileID: 663963055353044346}
+  m_PrefabAsset: {fileID: 0}

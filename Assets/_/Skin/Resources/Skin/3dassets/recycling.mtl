@@ -1,0 +1,56 @@
+newmtl concrete
+Kd 0.7100 0.7000 0.6700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl charcoal
+Kd 0.1500 0.1600 0.1700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl card
+Kd 0.6200 0.4500 0.2700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl yellow
+Kd 0.9300 0.7600 0.0900
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl steel
+Kd 0.7600 0.7800 0.8000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl green
+Kd 0.1000 0.4400 0.2700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl blue
+Kd 0.1300 0.3400 0.6600
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl orange
+Kd 0.8500 0.3500 0.0400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

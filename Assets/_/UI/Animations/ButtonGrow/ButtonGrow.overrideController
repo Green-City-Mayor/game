@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ButtonGrow
+  m_Controller: {fileID: 9100000, guid: 3c2a4bc1cda5559be5002e475bd90fc3, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -8916976592713147938, guid: 3c2a4bc1cda5559be5002e475bd90fc3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a6129ad37ac7f87b6a5b65983677c753, type: 2}
+  - m_OriginalClip: {fileID: 4675758788938947418, guid: 3c2a4bc1cda5559be5002e475bd90fc3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 498274e28e2e56e302bc7e84df75d2f7, type: 2}
+  - m_OriginalClip: {fileID: 8471603767435396022, guid: 3c2a4bc1cda5559be5002e475bd90fc3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 0a679826b1a580f5914fcbb320e388a5, type: 2}
+  - m_OriginalClip: {fileID: 3068539008991180553, guid: 3c2a4bc1cda5559be5002e475bd90fc3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 79d11f519d2bb7ed826b08591c266bc9, type: 2}
+  - m_OriginalClip: {fileID: 1178115975166741071, guid: 3c2a4bc1cda5559be5002e475bd90fc3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4a9dc6bb528bd4f377651d76cebe9c0b, type: 2}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 705a2afe9d20ec146a6bcc31dfbb8864, type: 3}
+  m_Name: Level_01_Objectives
+  m_EditorClassIdentifier: 
+  winObjectives:
+  - {fileID: 11400000, guid: 68ce5c0ab8e2f144da03515ee0267838, type: 2}
+  loseObjectives:
+  - {fileID: 11400000, guid: 6fc526ed1ec55b84fb7030665f2ab31a, type: 2}

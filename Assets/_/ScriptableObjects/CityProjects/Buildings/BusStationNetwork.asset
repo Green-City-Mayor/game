@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbfdfa968ed455047b8453da7bae6e43, type: 3}
+  m_Name: BusStationNetwork
+  m_EditorClassIdentifier: 
+  displayName: Bus Station Network
+  description: Establishes a city-wide transit web to reduce car dependency.
+  turns: 10
+  cost: 15000000
+  costPerTurn: 0
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -12
+    - Key: 3
+      Value: 0
+    - Key: 4
+      Value: 2
+    - Key: 5
+      Value: 1
+    - Key: 6
+      Value: 0
+  unlocks: []
+  prefab: {fileID: 7315437679610866940, guid: 7d19a4052e837a34c9d229620b348097, type: 3}
+  constructionPhases: []

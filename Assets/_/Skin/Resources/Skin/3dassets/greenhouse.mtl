@@ -1,0 +1,28 @@
+newmtl timber
+Kd 0.6200 0.4500 0.2700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl glass
+Kd 0.7200 0.8500 0.8800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl terracotta
+Kd 0.7900 0.3700 0.2200
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl galv
+Kd 0.7500 0.7800 0.8000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

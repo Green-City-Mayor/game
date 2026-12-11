@@ -1,0 +1,21 @@
+newmtl dark
+Kd 0.1300 0.1300 0.1500
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl amber
+Kd 0.9300 0.6000 0.1000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl white
+Kd 0.9100 0.9000 0.8700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

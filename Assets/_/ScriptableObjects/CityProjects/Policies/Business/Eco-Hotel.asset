@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988baaad04f3d6a47a572de89d220725, type: 3}
+  m_Name: Eco-Hotel
+  m_EditorClassIdentifier: 
+  displayName: Eco-Hotel
+  description: Credits for zero-waste and water-efficient tourist lodging.
+  turns: 6
+  cost: 0
+  costPerTurn: 400000
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -10
+    - Key: 3
+      Value: 5
+    - Key: 4
+      Value: 2
+    - Key: 5
+      Value: 15
+    - Key: 6
+      Value: 8
+  unlocks: []
+  buildingProject: {fileID: 11400000, guid: 3082a5999ed668648893099b859ca1d4, type: 2}

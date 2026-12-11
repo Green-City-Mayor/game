@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988baaad04f3d6a47a572de89d220725, type: 3}
+  m_Name: YouthClimateSummit
+  m_EditorClassIdentifier: 
+  displayName: Youth Climate Summit
+  description: Student-led forum for pitching green policies to the city.
+  turns: 5
+  cost: 300000
+  costPerTurn: 0
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -2
+    - Key: 3
+      Value: 10
+    - Key: 4
+      Value: 6
+    - Key: 5
+      Value: 0
+    - Key: 6
+      Value: 3
+  unlocks: []
+  buildingProject: {fileID: 11400000, guid: 5819fafbdd3f966428481372f3585192, type: 2}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbfdfa968ed455047b8453da7bae6e43, type: 3}
+  m_Name: WindEnergyPlant
+  m_EditorClassIdentifier: 
+  displayName: Wind Energy Plant
+  description: Creates a wind energy plant which serves as a green alternative source
+    of energy for the city.
+  turns: 5
+  cost: 8000000
+  costPerTurn: 0
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -10
+    - Key: 3
+      Value: 0
+    - Key: 4
+      Value: -1
+    - Key: 5
+      Value: 0
+  unlocks: []
+  prefab: {fileID: 5026550246231634144, guid: ab5da0bbcf8e31e47ac10d0f88f1d6f6, type: 3}
+  constructionPhases: []

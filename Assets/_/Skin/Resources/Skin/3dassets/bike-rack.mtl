@@ -1,0 +1,14 @@
+newmtl charcoal
+Kd 0.1200 0.1300 0.1500
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl steel
+Kd 0.7200 0.7500 0.7800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c21b371fc32f92440a70321059b34f23
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - emptyPlotProject: {fileID: 11400000, guid: 6606c190f9c596143a2fd1420443e899, type: 2}
+  - currentBuilding: {fileID: 11400000, guid: 6606c190f9c596143a2fd1420443e899, type: 2}
+  - visualAnchor: {instanceID: 0}
+  - openPlotUIEvent: {fileID: 11400000, guid: 5f38674003923b2439565a47cd254625, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

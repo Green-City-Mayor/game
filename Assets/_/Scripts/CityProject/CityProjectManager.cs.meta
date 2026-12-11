@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 707bda6ffae3bd246885bfc98ed81c6d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - UnlockedPolicyRemoveEvent: {fileID: 11400000, guid: daa7925b4b2b2074792e43a50a4fa016, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

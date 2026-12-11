@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7489592620190623130
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3625044643892469003}
+  m_Layer: 0
+  m_Name: Earthquake Grassy Park
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3625044643892469003
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7489592620190623130}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.19, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2956269629700895762}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &7940911381796881911
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3625044643892469003}
+    m_Modifications:
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.70710677
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.50000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.50000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 270
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9053936907247476500, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+      propertyPath: m_Name
+      value: 'GrassyPark (Missing Prefab with guid: a967d5543ef6da9429d22e72c66811c3)'
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3129367786983758429, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+    - {fileID: 822861431425426294, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+    - {fileID: 5268570908710059126, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+    - {fileID: 3498883279736859578, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+    - {fileID: 8414228721844897928, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+    - {fileID: 6078055505302629989, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+--- !u!4 &2956269629700895762 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 468542762713546520, guid: a967d5543ef6da9429d22e72c66811c3, type: 3}
+  m_PrefabInstance: {fileID: 7940911381796881911}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,28 @@
+newmtl ink
+Kd 0.2000 0.2100 0.2400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl coral
+Kd 0.8600 0.4700 0.4000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl slate
+Kd 0.4200 0.5500 0.6800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl sage
+Kd 0.5300 0.6700 0.4600
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

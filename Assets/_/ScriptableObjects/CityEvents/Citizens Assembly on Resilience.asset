@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 342431be762989c4a936dfb01055019c, type: 3}
+  m_Name: Citizens Assembly on Resilience
+  m_EditorClassIdentifier: 
+  eventName: Citizens Assembly on Resilience
+  eventDescription: A group of local delegates is convened to prioritize funding
+    that builds resilience over increased housing assistance
+  resourceChange:
+    _serializedList:
+    - Key: 0
+      Value: 0
+    - Key: 1
+      Value: -5
+    - Key: 3
+      Value: 1
+    - Key: 4
+      Value: -0.1
+    - Key: 5
+      Value: -0.2
+    - Key: 2
+      Value: -1000
+  revenueModifier:
+    _serializedList:
+    - Key: 0
+      Value:
+        value: 1.2
+        time: 12
+    - Key: 1
+      Value:
+        value: 1.1
+        time: 12
+  globalProgressModifer:
+    value: 1.1
+    time: 5
+  eventWeights:
+    constantOverride: 0
+    co2: 0
+    awareness: 0.7
+    resHap: 0.4
+    busHap: 0

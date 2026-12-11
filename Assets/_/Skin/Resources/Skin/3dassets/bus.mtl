@@ -1,0 +1,56 @@
+newmtl concrete
+Kd 0.7300 0.7300 0.7100
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl charcoal
+Kd 0.1550 0.1600 0.1750
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl canary
+Kd 0.9700 0.7800 0.1200
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl crimson
+Kd 0.8000 0.1600 0.1400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl steel
+Kd 0.7000 0.7300 0.7700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl azure
+Kd 0.0500 0.4000 0.7200
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl glass
+Kd 0.4000 0.6300 0.7400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl foliage
+Kd 0.2100 0.4500 0.2400
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

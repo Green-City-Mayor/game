@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988baaad04f3d6a47a572de89d220725, type: 3}
+  m_Name: ElectrificationIncentive
+  m_EditorClassIdentifier: 
+  displayName: Electrification incentive
+  description: Grants for capping methane gas lines to switch to clean power.
+  turns: 5
+  cost: 4000000
+  costPerTurn: 0
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -7
+    - Key: 3
+      Value: 0
+    - Key: 4
+      Value: 3
+    - Key: 5
+      Value: 1
+    - Key: 6
+      Value: 3
+  unlocks: []
+  buildingProject: {fileID: 11400000, guid: 25f16e64c7b5fd34f83b23495ec9e0aa, type: 2}

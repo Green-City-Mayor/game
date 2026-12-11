@@ -1,0 +1,14 @@
+newmtl dark
+Kd 0.2700 0.3400 0.3500
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl coral
+Kd 0.8400 0.3400 0.4000
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

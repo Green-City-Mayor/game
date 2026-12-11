@@ -1,0 +1,21 @@
+newmtl timber
+Kd 0.6200 0.4500 0.2700
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl soil
+Kd 0.2900 0.2100 0.1500
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl leaf
+Kd 0.3300 0.6700 0.2800
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

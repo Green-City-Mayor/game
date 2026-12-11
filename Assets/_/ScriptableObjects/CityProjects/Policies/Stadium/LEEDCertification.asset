@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988baaad04f3d6a47a572de89d220725, type: 3}
+  m_Name: LEEDCertification
+  m_EditorClassIdentifier: 
+  displayName: LEED Certification
+  description: Supports efforts to make the stadium in line with LEED standards.
+    This includes improvements to energy efficiency and an increase in use of energy
+    efficient materials.
+  turns: 5
+  cost: 5000000
+  costPerTurn: 0
+  yields:
+    _serializedList:
+    - Key: 1
+      Value: -6
+    - Key: 3
+      Value: 0
+    - Key: 4
+      Value: 2
+    - Key: 5
+      Value: 1
+  unlocks: []
+  buildingProject: {fileID: 11400000, guid: 5a875a33bf65e144cbadcedf12651366, type: 2}
