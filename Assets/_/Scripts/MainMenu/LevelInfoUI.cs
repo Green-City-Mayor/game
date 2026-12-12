@@ -27,11 +27,12 @@ public class LevelInfoUI : MonoBehaviour
     {
         playButton.onClick.RemoveAllListeners();
     }
-    public void LoadLevel(LevelInfo info)
+    public void LoadLevel(LevelInfo info, bool canPlay = true)
     {
         levelImage.sprite = info.levelSprite;
         levelName.text = info.levelName;
         levelDescription.text = info.levelDescription;
+        if (playButton != null) playButton.gameObject.SetActive(canPlay);
     }
     public void Hide()
     {

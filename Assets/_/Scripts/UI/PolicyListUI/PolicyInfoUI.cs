@@ -1,6 +1,7 @@
 using AYellowpaper.SerializedCollections;
 using Buildings;
 using CityProject;
+using GreenCityMayor.Level3;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -68,6 +69,10 @@ public class PolicyInfoUI : MonoBehaviour
             }
             policyDescriptionText.text += $"Unlocks: {unlocksString.TrimEnd(',', ' ')}\n";
         }
+        if (EmissionsManager.Instance != null)
+        {
+            policyDescriptionText.text += EmissionsManager.Instance.Describe(policy);
+        }
 
         foreach (var entry in statsSlider)
         {
@@ -86,6 +91,8 @@ public class PolicyInfoUI : MonoBehaviour
                 return currentPolicy.Cost != 0 ? currentPolicy.Cost : currentPolicy.CostPerTurn;
 
             default:
+                // Level 3 has no CO2/OceanHealth resource: hide those bars rather than show yields that do nothing.
+                if (EmissionsManager.Instance != null && !CityResources.Instance.HasResource(resourceType)) return 0;
                 return currentPolicy.Yields.GetValueOrDefault(resourceType);
         }
     }

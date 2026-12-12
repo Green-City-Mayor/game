@@ -22,6 +22,7 @@ public class PreviewShotsTest
         yield return Shoot("Tutorial", 1f, "tutorial.png");
         yield return Shoot("Level1", 1f, "level1.png");
         yield return Shoot("Level2-Costal", 1f, "level2.png");
+        yield return Shoot("Level3", 1f, "level3.png");
         yield return Shoot("Level1", 1.25f, "saved.png");
         yield return Shoot("Level1", 1.25f, "destroyed.png", true);
     }

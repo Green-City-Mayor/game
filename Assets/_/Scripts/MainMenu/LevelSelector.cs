@@ -46,11 +46,12 @@ public class LevelSelector : MonoBehaviour
         {
             currentLevel = index;
             levelInfoUI.gameObject.SetActive(true);
-            levelInfoUI.LoadLevel(levels[currentLevel]);
+            levelInfoUI.LoadLevel(levels[currentLevel], index != SceneIndex.Level4);
         }
     }
     public void LoadLevel()
     {
+        if (currentLevel == SceneIndex.Level4) return;
         if (currentLevel > 0)
         {
             LoadLevelEvent(currentLevel);

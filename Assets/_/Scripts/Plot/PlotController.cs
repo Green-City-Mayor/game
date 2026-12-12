@@ -39,6 +39,7 @@ public class PlotController : MonoBehaviour, IPlotController
     public event UnityAction PlotEnableEvent;
     public event UnityAction<BuildingDamageType> PlotDamagedEvent;
     public event UnityAction<BuildingProjectSO> PlotTearedDownEvent;
+    public static event UnityAction<PlotController, CityProjectSO> ProjectStarted;
 
     private void OnEnable()
     {
@@ -112,6 +113,7 @@ public class PlotController : MonoBehaviour, IPlotController
             visualAnchor.gameObject.SetActive(false);
             constructionVisual.StartProject(building);
         }
+        ProjectStarted?.Invoke(this, project);
         return true;
     }
     public void CancelProject()

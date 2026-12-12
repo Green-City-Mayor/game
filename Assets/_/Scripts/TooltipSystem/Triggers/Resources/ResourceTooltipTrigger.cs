@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using GreenCityMayor.Level3;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -19,6 +20,12 @@ namespace TooltipSystem
 
         protected virtual void SetContent()
         {
+            string level3 = EmissionsManager.Instance != null ? EmissionsManager.Instance.TooltipFor(type) : null;
+            if (level3 != null)
+            {
+                content = level3;
+                return;
+            }
             string _context = "";
             float resouceValue = CityResources.Instance.GetResourceValue(type);
             float startingValue = CityResources.Instance.GetResourceManager(type).StartingValue;

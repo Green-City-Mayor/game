@@ -40,16 +40,16 @@ print(g.turn, g.money, g.value("CO2"), g.log)
 | `sim/strategy.py` | Strategy search (simulated annealing) + replay / robustness report |
 | `sim/analyze.py` | Diversity / project-usage report over the restarts of the last search |
 | `sim/parity.py` | Compares Python against traces recorded in real Unity |
-| `sim/greencity/level3.py`, `sim/data/l3_params.json`, `sim/data/l3_profiles.json` | **Level 3 is in planning** (`Game3`): emissions as a flow, carbon budget as a stock. The Python model is here; the Unity level is not in this repo yet. It is built from Level 2's export plus the two hand-written JSON files. `load_any("Level3")` / `new_game()` pick it up |
+| `sim/greencity/level3.py`, `sim/data/l3_params.json`, `sim/data/l3_profiles.json` | **Level 3** (`Game3`): emissions as a flow, carbon budget as a stock. Port of `Assets/_/Scripts/Level3/EmissionsManager.cs`. Unlike other levels it is built from Level 2's export + the two hand-written JSON files, which are also what `scripts/setup-level3.ps1` writes into Unity. `load_any("Level3")` / `new_game()` pick it up. Design: `docs/design/LEVEL3.md` |
 | `sim/data/assets.json` | Every project/event/objective ScriptableObject, exported from Unity. **Generated, don't hand-edit** |
 | `sim/data/levels/<Scene>.json` | Per-level scene data: starting resources, plots, managers, tax sliders. **Generated** |
 | `sim/parity/plans/*.json` | Action scripts replayed in both Unity and Python (`level*_best.json` are written by strategy.py) |
 | `sim/results/<Level>_best.json` | Best strategy found (event-free score). `_robust.json` = best when optimizing vs random events |
 | `Assets/Editor/SimExport.cs` | Unity editor exporter that writes `sim/data/` (menu **Tools > Sim > Export Data For Python Simulator**) |
-| `Assets/_/Tests/PlayMode/ParityTraceTest.cs` | PlayMode test that replays each plan in the real scene and writes `TestResults/parity/<plan>.json` |
+| `Assets/_/Tests/Flagged/PlayMode/ParityTraceTest.cs` | PlayMode test that replays each plan in the real scene and writes `TestResults/parity/<plan>.json` |
 | `scripts/export-sim-data.ps1` | Runs the exporter in batch mode (Unity closed, ~15 s) |
 | `scripts/check-parity.ps1` | export + parity test + `parity.py` in one go (Unity closed, ~1-2 min) |
-| Level 3 Unity setup | Level 3 is in planning. There is no Unity scene or setup script for it in this repo yet |
+| `scripts/setup-level3.ps1` | Regenerates the Unity Level 3 scene/assets from `sim/data/l3_*.json` (Unity closed). Run before parity after changing those files |
 
 ## Keeping it in sync (IMPORTANT)
 

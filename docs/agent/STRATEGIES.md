@@ -68,13 +68,11 @@ Found by a 9-minute search (`--minutes 9`). An earlier 1-minute search found a t
 
 ## Level 3 "Nerdy Grid"
 
-Level 3 is in planning. The Unity level is not in this repo yet; the notes below are from the simulator.
-
 Different rules: emissions are a flow, there is a carbon budget, nothing subtracts CO2, and the only
-win is surviving 40 turns, graded A/B/C. Best found so far (grade A, in the simulator's
-`level3_best` plan): a 47k town at 40%/30% tax that electrifies homes and cars, builds one wind
+win is surviving 40 turns, graded A/B/C. Best found so far (grade A, confirmed in Unity by the
+`level3_best` parity plan): a 47k town at 40%/30% tax that electrifies homes and cars, builds one wind
 farm, bikes, and protects the ocean, ending at 34% of starting per-capita emissions within budget.
-Many other city sizes also win. Doing nothing loses at turn 23 (budget exhausted).
+Many other city sizes also win. Doing nothing loses at turn 23 (budget exhausted). Details: `docs/design/LEVEL3.md`.
 
 ## How to improve these
 

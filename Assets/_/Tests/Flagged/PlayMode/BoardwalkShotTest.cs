@@ -14,6 +14,7 @@ public class BoardwalkShotTest
     private const string Out = "TestResults/boardwalk/";
 
     [UnityTest] public IEnumerator Level2() { yield return Run("Level2-Costal"); }
+    [UnityTest] public IEnumerator Level3() { yield return Run("Level3"); }
 
     private static IEnumerator Run(string scene)
     {

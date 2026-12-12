@@ -13,7 +13,7 @@ detailed docs in `docs/agent/`:
 | `docs/agent/STRATEGIES.md` | Best known strategies for Level 1 and Level 2, and general insights |
 | `docs/open-source/README.md` | Plan to make the repo open source: which third-party asset packs are used (`scripts/audit-assets.ps1`), their licenses, CC0 replacements, and how to keep changes cherry-pickable to `master` |
 | `docs/agent/ART_PREVIEW.md` | Testing replacement CC0/CC BY 3D models (KayKit, Kenney, 3dassets.dev, Sketchfab) with PlayMode screenshot tests; the CC0 skin baked into the prefabs and scenes (`Assets/_/Skin/`, credits in its `CREDITS.md`); where the working assets live (git-excluded `_local/`); how hard plugging in your own art is; gotchas |
-| Level 3 | **In planning.** The simulator has a Level 3 model (`sim/greencity/level3.py`). The Unity level is not in this repo yet |
+| `docs/design/LEVEL3.md` | Level 3 "Nerdy Grid" (real stock/flow carbon): design, balance results, and how the Unity version is generated (`scripts/setup-level3.ps1`) |
 
 ## Verification loop (short version)
 
@@ -58,4 +58,4 @@ don't commit them unless the user asks:
 - `Assets/_/Settings/URP/Pipelines/High_PipelineAsset.asset`
 - `Assets/_/Settings/URP/Pipelines/Medium_PipelineAsset.asset`
 - `Assets/_/Settings/URP/Pipelines/Very High_PipelineAsset.asset`
-- `ProjectSettings/EditorBuildSettings.asset`: only line-ending noise. Level 3 is in planning, so it is not a build scene.
+- `ProjectSettings/EditorBuildSettings.asset`: only line-ending noise. Its real content (5 scenes, Level3 at index 4) is committed and written by `scripts/setup-level3.ps1`.

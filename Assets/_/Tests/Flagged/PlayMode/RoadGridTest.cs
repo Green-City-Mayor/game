@@ -46,6 +46,7 @@ public class RoadGridTest
     // it back to the ring (so 11 dead-end stubs) and the T becomes a plain H. One cell there holds two tiles.
     [UnityTest] public IEnumerator Level1_RoadGrid() => Run("Level1", Ring13, 99, 11);
     [UnityTest] public IEnumerator Level2_RoadGrid() => Run("Level2-Costal", Ring13, 88, 0);
+    [UnityTest] public IEnumerator Level3_RoadGrid() => Run("Level3", Ring13, 88, 0);
     // The tutorial scene puts X tiles at the four border junctions of its bottom row; the skin must place Ts.
     [UnityTest] public IEnumerator Tutorial_RoadGrid() => Run("Tutorial", Ring13x9, 63, 0);
 
