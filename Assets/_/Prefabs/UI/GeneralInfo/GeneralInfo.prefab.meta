@@ -1,12 +1,6 @@
 fileFormatVersion: 2
-<<<<<<<< HEAD:Assets/Prefabs/UI/GeneralInfo.prefab.meta
 guid: 234dae942b7cad742a90e8259a6784a2
 PrefabImporter:
-========
-guid: 5dc0e446aedc4634a8f8f0b942e85eda
-folderAsset: yes
-DefaultImporter:
->>>>>>>> master:Assets/ScriptableObjects/Policy/GovtPolicies/Government.meta
   externalObjects: {}
   userData: 
   assetBundleName: 
