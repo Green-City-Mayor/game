@@ -1,0 +1,10 @@
+{
+    "name": "GreenCityMayor.EditModeTests",
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

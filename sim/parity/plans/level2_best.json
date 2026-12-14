@@ -1,0 +1,150 @@
+{
+ "level": "Level2-Costal",
+ "turns": 15,
+ "actions": [
+  {
+   "turn": 1,
+   "type": "tax",
+   "target": "Resident",
+   "value": 0.0
+  },
+  {
+   "turn": 1,
+   "type": "tax",
+   "target": "Business",
+   "value": 0.0
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "BeachRestorationFund"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete 1/PlotManager",
+   "project": "Garden"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "YouthClimateSummit"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "SustainableSeafoodCert"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete 2/PlotManager",
+   "project": "GrassPark"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/OceanPlotManager Variant",
+   "project": "CoralBed"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "ElectrificationIncentive"
+  },
+  {
+   "turn": 4,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "BikeLaneMandate"
+  },
+  {
+   "turn": 5,
+   "type": "start",
+   "target": "City/Concrete/Concrete 1/PlotManager",
+   "project": "IntercroppingIncentive"
+  },
+  {
+   "turn": 6,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "ElectricVehicleChargingStationRequirement"
+  },
+  {
+   "turn": 6,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "EnergyEfficientLightingMandate"
+  },
+  {
+   "turn": 8,
+   "type": "tax",
+   "target": "Resident",
+   "value": 0.9
+  },
+  {
+   "turn": 8,
+   "type": "tax",
+   "target": "Business",
+   "value": 0.9
+  },
+  {
+   "turn": 8,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "GenderEqualityinEducationAct"
+  },
+  {
+   "turn": 8,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "Eco-Hotel"
+  },
+  {
+   "turn": 8,
+   "type": "start",
+   "target": "City/Concrete/Concrete 2/PlotManager",
+   "project": "PublicPlayground"
+  },
+  {
+   "turn": 10,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "ElectricVehicleTaxCredit"
+  },
+  {
+   "turn": 12,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "Plant-BasedCafeteria"
+  },
+  {
+   "turn": 13,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "GreywaterSubsidy"
+  },
+  {
+   "turn": 13,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "CircularPackagingGrant"
+  },
+  {
+   "turn": 14,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "MarineProtectedArea"
+  },
+  {
+   "turn": 15,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "MarineBiologyK-12"
+  }
+ ]
+}

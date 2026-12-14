@@ -1,0 +1,3517 @@
+{
+  "scene": "Assets/_/Scenes/Level3.unity",
+  "buildIndex": -1,
+  "components": [
+    {
+      "type": "GameManager",
+      "gameObject": "GameManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "currentTurn": 1,
+        "maxTurns": 40,
+        "maxCO2": 100,
+        "maxDebt": 0,
+        "winAtTurnLimit": true,
+        "cityEventTriggerEvent": {
+          "name": "CityEventTriggerEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/CityEventTriggerEvent.asset"
+        },
+        "turnStartEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "gameWinEvent": {
+          "name": "GameWinEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/GameWinEvent.asset"
+        },
+        "gameLoseEvent": {
+          "name": "GameLoseEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/GameLoseEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "GameManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "BeforeTurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/BeforeTurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "GameManager",
+                  "type": "GameManager",
+                  "gameObject": "GameManager"
+                },
+                "m_TargetAssemblyTypeName": "GameManager, Assembly-CSharp",
+                "m_MethodName": "BeforeTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "DataCollector",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "DataCollector",
+                  "type": "CityDataCollector",
+                  "gameObject": "DataCollector"
+                },
+                "m_TargetAssemblyTypeName": "CityDataCollector, Assembly-CSharp",
+                "m_MethodName": "UpdateCityData",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "CityResources",
+      "gameObject": "CityResources",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "defaultValue": {
+          "_serializedList": [
+            {
+              "Key": "Money",
+              "Value": 2.5E+07
+            },
+            {
+              "Key": "Population",
+              "Value": 25000
+            },
+            {
+              "Key": "Awareness",
+              "Value": 15
+            },
+            {
+              "Key": "ResidentialHappiness",
+              "Value": 20
+            },
+            {
+              "Key": "BusinessHappiness",
+              "Value": 20
+            },
+            {
+              "Key": "MarineHealth",
+              "Value": 50
+            },
+            {
+              "Key": "CarbonBudget",
+              "Value": 10000
+            },
+            {
+              "Key": "Emissions",
+              "Value": 0
+            },
+            {
+              "Key": "EmissionsPerCapita",
+              "Value": 0
+            }
+          ]
+        },
+        "defaultModifiers": {
+          "_serializedList": []
+        },
+        "resources": {
+          "_serializedList": []
+        }
+      }
+    },
+    {
+      "type": "CityProjectManager",
+      "gameObject": "CityProjectManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "defaultPolicies": {
+          "_serializedList": [
+            {
+              "Key": {
+                "name": "EmptyPlot",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+              },
+              "Value": [
+                {
+                  "name": "BusStationNetwork",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/BusStationNetwork.asset"
+                },
+                {
+                  "name": "Garden",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Garden.asset"
+                },
+                {
+                  "name": "GrassPark",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/GrassPark.asset"
+                },
+                {
+                  "name": "ParkingLot",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ParkingLot.asset"
+                },
+                {
+                  "name": "SolarEnergyPlant",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/SolarEnergyPlant.asset"
+                },
+                {
+                  "name": "Subway",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Subway.asset"
+                },
+                {
+                  "name": "ThemePark",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ThemePark.asset"
+                },
+                {
+                  "name": "PlasticRecovery",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/PlasticRecovery.asset"
+                },
+                {
+                  "name": "WaterPark",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WaterPark.asset"
+                },
+                {
+                  "name": "NuclearEnergyPlant",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/NuclearEnergyPlant.asset"
+                },
+                {
+                  "name": "Stadium",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Stadium.asset"
+                },
+                {
+                  "name": "WindEnergyPlant",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WindEnergyPlant.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "EmptyOceanPlot",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+              },
+              "Value": [
+                {
+                  "name": "MarineResearchCenter",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/MarineResearchCenter.asset"
+                },
+                {
+                  "name": "OffshoreWindFarm",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/OffshoreWindFarm.asset"
+                },
+                {
+                  "name": "CoralBed",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/CoralBed.asset"
+                },
+                {
+                  "name": "SustainableFishery",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/SustainableFishery.asset"
+                },
+                {
+                  "name": "WaveEnergyHarvesting",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WaveEnergyHarvesting.asset"
+                },
+                {
+                  "name": "Boardwalk",
+                  "type": "BuildingProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Boardwalk.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "Residential",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+              },
+              "Value": [
+                {
+                  "name": "ElectrificationIncentive",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/Electrificationincentive.asset"
+                },
+                {
+                  "name": "EnergyEfficientLightingMandate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/EnergyEfficientLightingMandate.asset"
+                },
+                {
+                  "name": "GreywaterSubsidy",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/GreywaterSubsidy.asset"
+                },
+                {
+                  "name": "HomeApplianceReplacementCredit",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/HomeApplianceReplacementCredit.asset"
+                },
+                {
+                  "name": "ImprovedHomeInsulationMandate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/ImprovedHomeInsulationMandate.asset"
+                },
+                {
+                  "name": "Low-FlowMandate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/Low-FlowMandate.asset"
+                },
+                {
+                  "name": "ResidentOnlyHomeownership",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/ResidentOnlyHomeownership.asset"
+                },
+                {
+                  "name": "SolarPowerTaxCredit",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/SolarPowerTaxCredit.asset"
+                },
+                {
+                  "name": "SolarRoofingMandate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/SolarRoofingMandate.asset"
+                },
+                {
+                  "name": "XeriscapingRebate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Residential/XeriscapingRebate.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "Business",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+              },
+              "Value": [
+                {
+                  "name": "BusinessApplianceReplacementCredit",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/BusinessApplianceReplacementCredit.asset"
+                },
+                {
+                  "name": "BusinessApplianceReplacementMandate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/BusinessApplianceReplacementMandate.asset"
+                },
+                {
+                  "name": "CircularPackagingGrant",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/CircularPackagingGrant.asset"
+                },
+                {
+                  "name": "Eco-Hotel",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/Eco-Hotel.asset"
+                },
+                {
+                  "name": "SustainableSeafoodCert",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/SustainableSeafoodCert.asset"
+                },
+                {
+                  "name": "TourismImpactFee",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Business/TourismImpactFee.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "Government",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+              },
+              "Value": [
+                {
+                  "name": "BikeLaneMandate",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/BikeLaneMandate.asset"
+                },
+                {
+                  "name": "BoardofEnvironmentalAwareness",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/BoardofEnvironmentalAwareness.asset"
+                },
+                {
+                  "name": "ElectricVehicleChargingStationRequirement",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/ElectricVehicleChargingStationRequirement.asset"
+                },
+                {
+                  "name": "WalkableCityInitiative",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/WalkableCityInitiative.asset"
+                },
+                {
+                  "name": "E-BikeServiceFunding",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/E-Bikeservicefunding.asset"
+                },
+                {
+                  "name": "ElectricVehicleTaxCredit",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/ElectricVehicleTaxCredit.asset"
+                },
+                {
+                  "name": "MarineProtectedArea",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/MarineProtectedArea.asset"
+                },
+                {
+                  "name": "CoastalManagedRetreat",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/CoastalManagedRetreat.asset"
+                },
+                {
+                  "name": "BeachRestorationFund",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Government/BeachRestorationFund.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "School",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+              },
+              "Value": [
+                {
+                  "name": "DietandNutritionEducationRequirement",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/DietandNutritionEducationRequirement.asset"
+                },
+                {
+                  "name": "EnvironmentalEducationRequirement",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/EnvironmentalEducationRequirement.asset"
+                },
+                {
+                  "name": "GenderEqualityinEducationAct",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/GenderEqualityinEducationAct.asset"
+                },
+                {
+                  "name": "GovernmentandEconomicsEducationRequirement",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/GovernmentandEconomicsEducationRequirement.asset"
+                },
+                {
+                  "name": "MarineBiologyK-12",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/MarineBiologyK-12.asset"
+                },
+                {
+                  "name": "Plant-BasedCafeteria",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/Plant-BasedCafeteria.asset"
+                },
+                {
+                  "name": "YouthClimateSummit",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/School/YouthClimateSummit.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "BusStationNetwork",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/BusStationNetwork.asset"
+              },
+              "Value": [
+                {
+                  "name": "ElectricBusses",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/BusStationNetwork/ElectricBusses.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "Garden",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Garden.asset"
+              },
+              "Value": [
+                {
+                  "name": "IntercroppingIncentive",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Garden/IntercroppingIncentive.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "GrassPark",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/GrassPark.asset"
+              },
+              "Value": [
+                {
+                  "name": "PublicPlayground",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/GrassPark/PublicPlayground.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "ParkingLot",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ParkingLot.asset"
+              },
+              "Value": [
+                {
+                  "name": "Cool&PermeablePavement",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/ParkingLot/Cool&PermeablePavement.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "Subway",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Subway.asset"
+              },
+              "Value": [
+                {
+                  "name": "IncreasedSubwayFunding",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Subway/IncreasedSubwayFunding.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "ThemePark",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/ThemePark.asset"
+              },
+              "Value": [
+                {
+                  "name": "Eco-ThemedAttractions",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/ThemePark/Eco-ThemedAttractions.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "WindEnergyPlant",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/WindEnergyPlant.asset"
+              },
+              "Value": [
+                {
+                  "name": "WildlifeDeterrents",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/WindEnergyPlant/WildlifeDeterrents.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "NuclearEnergyPlant",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/NuclearEnergyPlant.asset"
+              },
+              "Value": [
+                {
+                  "name": "NuclearEnergySafetyPlan",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/NuclearEnergyPlant/NuclearEnergySafetyPlan.asset"
+                }
+              ]
+            },
+            {
+              "Key": {
+                "name": "Stadium",
+                "type": "BuildingProjectSO",
+                "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Stadium.asset"
+              },
+              "Value": [
+                {
+                  "name": "LEEDCertification",
+                  "type": "PolicyProjectSO",
+                  "path": "Assets/_/ScriptableObjects/CityProjects/Policies/Stadium/LEEDCertification.asset"
+                }
+              ]
+            }
+          ]
+        },
+        "<NonDestructableBuildings>k__BackingField": [
+          {
+            "name": "EmptyPlot",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+          },
+          {
+            "name": "EmptyOceanPlot",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+          },
+          {
+            "name": "Business",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+          },
+          {
+            "name": "Government",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+          },
+          {
+            "name": "Residential",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+          },
+          {
+            "name": "School",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+          }
+        ]
+      }
+    },
+    {
+      "type": "CityBuildingsManager",
+      "gameObject": "CityBuildingManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "teardownCost": 3000000,
+        "buildBuildings": [
+          {
+            "name": "EmptyPlot",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+          },
+          {
+            "name": "EmptyOceanPlot",
+            "type": "BuildingProjectSO",
+            "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+          }
+        ]
+      }
+    },
+    {
+      "type": "TaxManager",
+      "gameObject": "TaxManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "taxes": {
+          "_serializedList": []
+        }
+      }
+    },
+    {
+      "type": "TaxHappinessManager",
+      "gameObject": "TaxManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "happinessYields": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "minValue": -9,
+                "neturalValue": 2,
+                "maxValue": 9
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "minValue": -5,
+                "neturalValue": 1,
+                "maxValue": 5
+              }
+            }
+          ]
+        },
+        "TAX_HAPPINESS_COEFF": 33.3333321,
+        "taxHappiness": {
+          "_serializedList": []
+        }
+      }
+    },
+    {
+      "type": "RevenueManager",
+      "gameObject": "RevenueManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "cityBuildingsManager": null,
+        "tempModifiers": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "value": 1,
+                "time": 0
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "value": 1,
+                "time": 0
+              }
+            }
+          ]
+        },
+        "PERSONAL_INCOME_PER_TURN": 45
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "RevenueManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "BeforeTurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/BeforeTurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "RevenueManager",
+                  "type": "RevenueManager",
+                  "gameObject": "RevenueManager"
+                },
+                "m_TargetAssemblyTypeName": "RevenueManager, Assembly-CSharp",
+                "m_MethodName": "BeforeTurnEnd",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PopulationManager",
+      "gameObject": "PopulationManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "maxPopulation": 600000,
+        "minPopulation": 10000
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "PopulationManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PopulationManager",
+                  "type": "PopulationManager",
+                  "gameObject": "PopulationManager"
+                },
+                "m_TargetAssemblyTypeName": "PopulationManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnEnd",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "PopulationManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "BeforeTurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/BeforeTurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PopulationManager",
+                  "type": "PopulationManager",
+                  "gameObject": "PopulationManager"
+                },
+                "m_TargetAssemblyTypeName": "PopulationManager, Assembly-CSharp",
+                "m_MethodName": "BeforeTurnEnd",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "TurnProgressManager",
+      "gameObject": "TurnProgressManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "baseProgressionRate": 1,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "cachedAwareness": 0
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "TurnProgressManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "TurnProgressManager",
+                  "type": "TurnProgressManager",
+                  "gameObject": "TurnProgressManager"
+                },
+                "m_TargetAssemblyTypeName": "TurnProgressManager, Assembly-CSharp",
+                "m_MethodName": "OnNewTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "TurnProgressManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "BeforeTurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/BeforeTurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "TurnProgressManager",
+                  "type": "TurnProgressManager",
+                  "gameObject": "TurnProgressManager"
+                },
+                "m_TargetAssemblyTypeName": "TurnProgressManager, Assembly-CSharp",
+                "m_MethodName": "BeforeTurnEnd",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "TurnTransitionHandler",
+      "gameObject": "TurnHandler",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "beforeTurnEndEvent": {
+          "name": "BeforeTurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/BeforeTurnEndEvent.asset"
+        },
+        "turnEndEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "beforeTurnStartEvent": {
+          "name": "BeforeTurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/BeforeTurnStartEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "TurnHandler",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "PlayerEndTurnEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/PlayerEndTurnEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "TurnHandler",
+                  "type": "TurnTransitionHandler",
+                  "gameObject": "TurnHandler"
+                },
+                "m_TargetAssemblyTypeName": "TurnTransitionHandler, Assembly-CSharp",
+                "m_MethodName": "EndTurn",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "CityEventManager",
+      "gameObject": "CityEventManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "events": [
+          {
+            "name": "Citizens Assembly on Resilience",
+            "type": "CityEventSO",
+            "path": "Assets/_/ScriptableObjects/CityEvents/Citizens Assembly on Resilience.asset"
+          },
+          {
+            "name": "Massive Incentive Drop",
+            "type": "CityEventSO",
+            "path": "Assets/_/ScriptableObjects/CityEvents/Massive Incentive Drop.asset"
+          },
+          {
+            "name": "Earthquake",
+            "type": "BuildingEventSO",
+            "path": "Assets/_/ScriptableObjects/CityEvents/Building/Earthquake.asset"
+          },
+          {
+            "name": "Mass Flooding",
+            "type": "BuildingEventSO",
+            "path": "Assets/_/ScriptableObjects/CityEvents/Building/Mass Flooding.asset"
+          },
+          {
+            "name": "Obstructionist Citizen Group",
+            "type": "BuildingEventSO",
+            "path": "Assets/_/ScriptableObjects/CityEvents/Building/Obstructionist Citizen Group.asset"
+          }
+        ],
+        "customEvents": [],
+        "executor": {
+          "name": "CityEventManager",
+          "type": "CityEventExecutor",
+          "gameObject": "CityEventManager"
+        },
+        "selector": {
+          "name": "CityEventManager",
+          "type": "CityEventSelector",
+          "gameObject": "CityEventManager"
+        },
+        "turnStartEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "CityEventSelector",
+      "gameObject": "CityEventManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "eventThreshold": 0.1,
+        "events": [],
+        "onCooldown": {
+          "_serializedList": []
+        },
+        "eventCoolDown": 8
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "CityEventManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "CityEventTriggerEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/CityEventTriggerEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "CityEventManager",
+                  "type": "CityEventManager",
+                  "gameObject": "CityEventManager"
+                },
+                "m_TargetAssemblyTypeName": "CityEventManager, Assembly-CSharp",
+                "m_MethodName": "TriggerEvent",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "ObjectivesManager",
+      "gameObject": "ObjectivesManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "objectivesConfig": {
+          "name": "Level_03_Objectives",
+          "type": "ObjectivesConfig",
+          "path": "Assets/_/ScriptableObjects/Level3/Level_03_Objectives.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "SceneLoader",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "QuitGameEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/SceneLoading/QuitGameEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "SceneLoader",
+                  "type": "SceneLoader",
+                  "gameObject": "SceneLoader"
+                },
+                "m_TargetAssemblyTypeName": "SceneLoader, Assembly-CSharp",
+                "m_MethodName": "ExitGame",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "SceneLoader",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "RestartGameEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/SceneLoading/RestartGameEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "SceneLoader",
+                  "type": "SceneLoader",
+                  "gameObject": "SceneLoader"
+                },
+                "m_TargetAssemblyTypeName": "SceneLoader, Assembly-CSharp",
+                "m_MethodName": "RestartGame",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete 1/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete 1/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 1/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete 1/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 1/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 1/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete 1/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete 2/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete 2/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 2/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete 2/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 2/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 2/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete 2/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete 3/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete 3/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 3/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete 3/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 3/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 3/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete 3/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete 4/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete 4/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 4/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete 4/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 4/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 4/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete 4/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete Government/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "Government",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Government.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete Government/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Government/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete Government/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Government/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Government/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete Government/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete 5/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete 5/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 5/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete 5/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 5/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete 5/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete 5/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete Residential/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "Residential",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Residential.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete Residential/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Residential/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete Residential/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Residential/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Residential/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete Residential/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete School/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "School",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/School.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete School/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete School/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete School/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete School/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete School/PlotManager/BuildingVisuals/School/DamageVisual/DamagedSchool/School/ProgressIndicatorUI",
+      "activeInHierarchy": false,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "ProgressIndicatorUI",
+                  "type": "ProgressBar",
+                  "gameObject": "City/Concrete/Concrete School/PlotManager/BuildingVisuals/School/DamageVisual/DamagedSchool/School/ProgressIndicatorUI"
+                },
+                "m_TargetAssemblyTypeName": "ProgressBar, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete School/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete School/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/Concrete/Concrete Business/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "Business",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/Business.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/Concrete/Concrete Business/PlotManager/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Business/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PlotManager",
+                  "type": "PlotController",
+                  "gameObject": "City/Concrete/Concrete Business/PlotManager"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Business/PlotManager",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/Concrete/Concrete Business/PlotManager/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/Concrete/Concrete Business/PlotManager/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/OceanPlotManager Variant",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/OceanPlotManager Variant/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "OceanPlotManager Variant",
+                  "type": "PlotController",
+                  "gameObject": "City/OceanPlotManager Variant"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/OceanPlotManager Variant/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/OceanPlotManager Variant (1)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/OceanPlotManager Variant (1)/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (1)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "OceanPlotManager Variant (1)",
+                  "type": "PlotController",
+                  "gameObject": "City/OceanPlotManager Variant (1)"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (1)",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (1)/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/OceanPlotManager Variant (1)/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/OceanPlotManager Variant (2)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/OceanPlotManager Variant (2)/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (2)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "OceanPlotManager Variant (2)",
+                  "type": "PlotController",
+                  "gameObject": "City/OceanPlotManager Variant (2)"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (2)",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (2)/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/OceanPlotManager Variant (2)/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/OceanPlotManager Variant (3)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/OceanPlotManager Variant (3)/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (3)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "OceanPlotManager Variant (3)",
+                  "type": "PlotController",
+                  "gameObject": "City/OceanPlotManager Variant (3)"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (3)",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (3)/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/OceanPlotManager Variant (3)/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "PlotController",
+      "gameObject": "City/OceanPlotManager Variant (4)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "emptyPlotProject": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "currentBuilding": {
+          "name": "EmptyOceanPlot",
+          "type": "BuildingProjectSO",
+          "path": "Assets/_/ScriptableObjects/CityProjects/Buildings/EmptyOceanPlot.asset"
+        },
+        "visualAnchor": {
+          "name": "BuildingVisuals",
+          "type": "Transform",
+          "gameObject": "City/OceanPlotManager Variant (4)/BuildingVisuals"
+        },
+        "disableTime": 0,
+        "progressModifier": {
+          "value": 1,
+          "time": 0
+        },
+        "openPlotUIEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (4)",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnEndEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnEndEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "OceanPlotManager Variant (4)",
+                  "type": "PlotController",
+                  "gameObject": "City/OceanPlotManager Variant (4)"
+                },
+                "m_TargetAssemblyTypeName": "PlotManager, Assembly-CSharp",
+                "m_MethodName": "ExcuteTurn",
+                "m_Mode": "Float",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 1,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (4)",
+      "activeInHierarchy": true,
+      "enabled": false,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "City/OceanPlotManager Variant (4)/BuildingWorldCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "BuildingWorldCanvas",
+                  "type": "PlotManagerUI",
+                  "gameObject": "City/OceanPlotManager Variant (4)/BuildingWorldCanvas"
+                },
+                "m_TargetAssemblyTypeName": "BuildingUIManager, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "ResourceCanvas/ObjectivesPanel/Popup Base - Light/Bottom/Content/Lose/TurnText",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "TurnText",
+                  "type": "TurnUI",
+                  "gameObject": "ResourceCanvas/ObjectivesPanel/Popup Base - Light/Bottom/Content/Lose/TurnText"
+                },
+                "m_TargetAssemblyTypeName": "TurnUI, Assembly-CSharp",
+                "m_MethodName": "OnTurnStart",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "TaxManagerUI",
+      "gameObject": "TaxCanvas/TaxManagerUI",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "taxSliders": {
+          "_serializedList": [
+            {
+              "Key": "Resident",
+              "Value": {
+                "name": "Resident",
+                "type": "TaxSliderUI",
+                "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Resident"
+              }
+            },
+            {
+              "Key": "Business",
+              "Value": {
+                "name": "Business",
+                "type": "TaxSliderUI",
+                "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Business"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "TaxSliderUI",
+      "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Resident",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "slider": {
+          "name": "ResSlider",
+          "type": "Slider",
+          "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Resident/ResSlider"
+        },
+        "sliderText": {
+          "name": "ResSliderValue",
+          "type": "TextMeshProUGUI",
+          "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Resident/ResSliderValue"
+        }
+      }
+    },
+    {
+      "type": "Slider",
+      "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Resident/ResSlider",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "m_Direction": "LeftToRight",
+        "m_MinValue": 0,
+        "m_MaxValue": 0.9,
+        "m_WholeNumbers": false,
+        "m_Value": 0.2,
+        "m_OnValueChanged": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "TaxSliderUI",
+      "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Business",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "slider": {
+          "name": "BusSlider",
+          "type": "Slider",
+          "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Business/BusSlider"
+        },
+        "sliderText": {
+          "name": "BusSliderValue",
+          "type": "TextMeshProUGUI",
+          "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Business/BusSliderValue"
+        }
+      }
+    },
+    {
+      "type": "Slider",
+      "gameObject": "TaxCanvas/TaxManagerUI/Bottom/Content/Business/BusSlider",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "m_Direction": "LeftToRight",
+        "m_MinValue": 0,
+        "m_MaxValue": 0.9,
+        "m_WholeNumbers": false,
+        "m_Value": 0.2,
+        "m_OnValueChanged": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "PolicyListCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "PlayerEndTurnEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/PlayerEndTurnEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PolicyList",
+                  "type": "GameObject",
+                  "gameObject": "PolicyListCanvas/PolicyList"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+                "m_MethodName": "SetActive",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              },
+              {
+                "m_Target": {
+                  "name": "PolicyListCanvas",
+                  "type": "GameEventListener",
+                  "gameObject": "PolicyListCanvas"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.Behaviour, UnityEngine",
+                "m_MethodName": "set_enabled",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "PolicyListCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "OpenPolicyListEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/Building/OpenPolicyListEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PolicyList",
+                  "type": "PolicyListManager",
+                  "gameObject": "PolicyListCanvas/PolicyList"
+                },
+                "m_TargetAssemblyTypeName": "PolicyListManager, Assembly-CSharp",
+                "m_MethodName": "Init",
+                "m_Mode": "EventDefined",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "PolicyListCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "PolicyListCanvas",
+                  "type": "GameEventListener",
+                  "gameObject": "PolicyListCanvas"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.Behaviour, UnityEngine",
+                "m_MethodName": "set_enabled",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": true
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "Canvas/NextTurnButton",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "TurnStartEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/TurnRelated/TurnStartEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "NextTurnButton",
+                  "type": "Button",
+                  "gameObject": "Canvas/NextTurnButton"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.UI.Selectable, UnityEngine.UI",
+                "m_MethodName": "set_interactable",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": true
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "Canvas/NextTurnButton",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "GameWinEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/GameWinEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "NextTurnButton",
+                  "type": "GameObject",
+                  "gameObject": "Canvas/NextTurnButton"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+                "m_MethodName": "SetActive",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "Canvas/NextTurnButton",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "GameLoseEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/GameLoseEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "NextTurnButton",
+                  "type": "GameObject",
+                  "gameObject": "Canvas/NextTurnButton"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+                "m_MethodName": "SetActive",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": false
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "WinCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "GameWinEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/GameWinEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "ModernLight - End Game",
+                  "type": "Popup",
+                  "gameObject": "WinCanvas/ModernLight - End Game"
+                },
+                "m_TargetAssemblyTypeName": "GreenCityMayor.UI.Popup, Assembly-CSharp",
+                "m_MethodName": "Open",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": true
+                },
+                "m_CallState": "RuntimeOnly"
+              },
+              {
+                "m_Target": {
+                  "name": "ModernLight - End Game",
+                  "type": "GameObject",
+                  "gameObject": "WinCanvas/ModernLight - End Game"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+                "m_MethodName": "SetActive",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": true
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "GameEventListener",
+      "gameObject": "LoseCanvas",
+      "activeInHierarchy": true,
+      "enabled": true,
+      "fields": {
+        "gameEvent": {
+          "name": "GameLoseEvent",
+          "type": "GameEvent",
+          "path": "Assets/_/ScriptableObjects/Events/GameLoseEvent.asset"
+        },
+        "response": {
+          "m_PersistentCalls": {
+            "m_Calls": [
+              {
+                "m_Target": {
+                  "name": "ModernLight - End Game",
+                  "type": "Popup",
+                  "gameObject": "LoseCanvas/ModernLight - End Game"
+                },
+                "m_TargetAssemblyTypeName": "GreenCityMayor.UI.Popup, Assembly-CSharp",
+                "m_MethodName": "Open",
+                "m_Mode": "Void",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": true
+                },
+                "m_CallState": "RuntimeOnly"
+              },
+              {
+                "m_Target": {
+                  "name": "ModernLight - End Game",
+                  "type": "GameObject",
+                  "gameObject": "LoseCanvas/ModernLight - End Game"
+                },
+                "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+                "m_MethodName": "SetActive",
+                "m_Mode": "Bool",
+                "m_Arguments": {
+                  "m_ObjectArgument": null,
+                  "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+                  "m_IntArgument": 0,
+                  "m_FloatArgument": 0,
+                  "m_StringArgument": "",
+                  "m_BoolArgument": true
+                },
+                "m_CallState": "RuntimeOnly"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

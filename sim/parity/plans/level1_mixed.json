@@ -1,0 +1,25 @@
+{
+  "level": "Level1",
+  "turns": 30,
+  "actions": [
+    {"turn": 1, "type": "tax", "target": "Resident", "value": 0.3},
+    {"turn": 1, "type": "tax", "target": "Business", "value": 0.3},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete Residential/PlotManager", "project": "SolarPowerTaxCredit"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete School/PlotManager", "project": "GenderEqualityinEducationAct"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete 1/PlotManager", "project": "Garden"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete Business/PlotManager", "project": "BusinessApplianceReplacementMandate"},
+    {"turn": 2, "type": "start", "target": "City/Concrete/Concrete 3/PlotManager", "project": "Garden"},
+    {"turn": 3, "type": "start", "target": "City/Concrete/Concrete Government/PlotManager", "project": "BikeLaneMandate"},
+    {"turn": 6, "type": "start", "target": "City/Concrete/Concrete 2/PlotManager", "project": "WindEnergyPlant"},
+    {"turn": 8, "type": "tax", "target": "Resident", "value": 0.5},
+    {"turn": 8, "type": "start", "target": "City/Concrete/Concrete Government/PlotManager", "project": "E-BikeServiceFunding"},
+    {"turn": 10, "type": "start", "target": "City/Concrete/Concrete Residential/PlotManager", "project": "HomeApplianceReplacementCredit"},
+    {"turn": 12, "type": "teardown", "target": "City/Concrete/Concrete 1/PlotManager"},
+    {"turn": 13, "type": "start", "target": "City/Concrete/Concrete 1/PlotManager", "project": "GrassPark"},
+    {"turn": 14, "type": "start", "target": "City/Concrete/Concrete Government/PlotManager", "project": "WalkableCityInitiative"},
+    {"turn": 15, "type": "cancel", "target": "City/Concrete/Concrete Government/PlotManager"},
+    {"turn": 16, "type": "start", "target": "City/Concrete/Concrete School/PlotManager", "project": "EnvironmentalEducationRequirement"},
+    {"turn": 18, "type": "tax", "target": "Business", "value": 0.6},
+    {"turn": 20, "type": "start", "target": "City/Concrete/Concrete 4/PlotManager", "project": "SolarEnergyPlant"}
+  ]
+}

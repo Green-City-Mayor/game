@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 
-public enum SceneIndex { MainMenu = 0, Tutorial = 1, Level1 = 2, Level2 = 3, Quit = -1 };
+public enum SceneIndex { MainMenu = 0, Tutorial = 1, Level1 = 2, Level2 = 3, Level3 = 4, Level4 = 5, Quit = -1 };
 namespace SceneManagment
 {
     public class SceneTransitionManager : MonoBehaviour
@@ -96,6 +96,9 @@ namespace SceneManagment
                     LoadLevel((int)scene);
                     break;
                 case SceneIndex.Level2:
+                    LoadLevel((int)scene);
+                    break;
+                case SceneIndex.Level3:
                     LoadLevel((int)scene);
                     break;
                 case SceneIndex.Tutorial:

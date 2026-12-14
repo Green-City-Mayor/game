@@ -17,4 +17,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_/Scenes/Level2-Costal.unity
     guid: 95d203bed6aa0054f93da73fd9b3f9ff
+  - enabled: 1
+    path: Assets/_/Scenes/Level3.unity
+    guid: a6dd7006e4e5586459b89fdaf0d23f51
   m_configObjects: {}

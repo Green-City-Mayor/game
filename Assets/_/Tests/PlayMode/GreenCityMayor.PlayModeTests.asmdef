@@ -1,0 +1,7 @@
+{
+    "name": "GreenCityMayor.PlayModeTests",
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "autoReferenced": false
+}

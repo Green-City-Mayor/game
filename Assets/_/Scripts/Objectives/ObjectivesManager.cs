@@ -106,6 +106,14 @@ namespace GreenCityMayor.Objectives
         }
         private void OnResourceUpdated(ResourceType type, float value)
         {
+            ApplyToAllObjectives(obj =>
+            {
+                if (obj.ObjectiveDefinition is ResourceObjective resourceObjective && resourceObjective.Resource == type
+                    && obj is RunTimeComparisionObjective comparisionObjective)
+                {
+                    comparisionObjective.SetProgress(value);
+                }
+            });
             switch (type)
             {
                 case ResourceType.Money:

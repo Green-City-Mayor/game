@@ -1,0 +1,22 @@
+{
+  "level": "Level2-Costal",
+  "turns": 30,
+  "actions": [
+    {"turn": 1, "type": "tax", "target": "Resident", "value": 0.4},
+    {"turn": 1, "type": "tax", "target": "Business", "value": 0.2},
+    {"turn": 1, "type": "start", "target": "City/OceanPlotManager Variant", "project": "KelpForest"},
+    {"turn": 1, "type": "start", "target": "City/OceanPlotManager Variant (1)", "project": "SeagrassMeadow"},
+    {"turn": 1, "type": "start", "target": "City/OceanPlotManager Variant (2)", "project": "CoralBed"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete Business/PlotManager", "project": "SustainableSeafoodCert"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete School/PlotManager", "project": "MarineBiologyK-12"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete Government/PlotManager", "project": "MarineProtectedArea"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete 1/PlotManager", "project": "PlasticRecovery"},
+    {"turn": 1, "type": "start", "target": "City/Concrete/Concrete Residential/PlotManager", "project": "GreywaterSubsidy"},
+    {"turn": 4, "type": "start", "target": "City/OceanPlotManager Variant (3)", "project": "KelpForest"},
+    {"turn": 6, "type": "start", "target": "City/Concrete/Concrete 2/PlotManager", "project": "SolarEnergyPlant"},
+    {"turn": 7, "type": "start", "target": "City/Concrete/Concrete School/PlotManager", "project": "Plant-BasedCafeteria"},
+    {"turn": 9, "type": "tax", "target": "Business", "value": 0.4},
+    {"turn": 10, "type": "start", "target": "City/OceanPlotManager Variant (3)", "project": "OffshoreWindFarm"},
+    {"turn": 12, "type": "start", "target": "City/Concrete/Concrete Business/PlotManager", "project": "Eco-Hotel"}
+  ]
+}

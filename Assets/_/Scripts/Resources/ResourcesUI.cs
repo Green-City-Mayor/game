@@ -1,7 +1,9 @@
 using UnityEngine;
 using TMPro;
 
-public enum ResourceType { Money, CO2, Population, Awareness, ResidentialHappiness, BusinessHappiness, OceanHealth }
+// Append only: values are serialized as ints in scenes/assets. The last four are Level 3 only (EmissionsManager).
+public enum ResourceType { Money, CO2, Population, Awareness, ResidentialHappiness, BusinessHappiness, OceanHealth,
+    CarbonBudget, Emissions, EmissionsPerCapita, MarineHealth }
 public class ResourcesUI : MonoBehaviour
 {
     public int Money => (int)CityResources.Instance.GetResourceValue(ResourceType.Money);

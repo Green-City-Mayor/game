@@ -1,0 +1,59 @@
+{
+  "level": "Level1",
+  "score": 26,
+  "outcome": "win",
+  "turn": 26,
+  "strategy": {
+    "order": [
+      "SolarEnergyPlant",
+      "ElectricBusses",
+      "ThemePark",
+      "BusStationNetwork",
+      "E-BikeServiceFunding",
+      "SolarRoofingMandate",
+      "ElectricVehicleChargingStationRequirement",
+      "ResidentOnlyHomeownership",
+      "LEEDCertification",
+      "Cool&PermeablePavement",
+      "EnvironmentalEducationRequirement",
+      "BikeLaneMandate",
+      "Garden",
+      "IntercroppingIncentive",
+      "WindEnergyPlant",
+      "ImprovedHomeInsulationMandate",
+      "WildlifeDeterrents",
+      "NuclearEnergySafetyPlan",
+      "GrassPark",
+      "SolarPowerTaxCredit",
+      "GovernmentandEconomicsEducationRequirement",
+      "Subway",
+      "BusinessApplianceReplacementCredit",
+      "ElectricVehicleTaxCredit",
+      "EnergyEfficientLightingMandate",
+      "IncreasedSubwayFunding",
+      "HomeApplianceReplacementCredit",
+      "BusinessApplianceReplacementMandate",
+      "NuclearEnergyPlant",
+      "Eco-ThemedAttractions",
+      "BoardofEnvironmentalAwareness",
+      "GenderEqualityinEducationAct",
+      "ParkingLot",
+      "DietandNutritionEducationRequirement",
+      "PublicPlayground",
+      "Stadium",
+      "WalkableCityInitiative"
+    ],
+    "cutoff": 28,
+    "tax1": [
+      0.2,
+      0.0
+    ],
+    "tax2": [
+      0.8,
+      0.6
+    ],
+    "switch_turn": 16,
+    "reserve": 1000000.0,
+    "min_net": 250000.0
+  }
+}

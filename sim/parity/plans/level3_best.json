@@ -1,0 +1,156 @@
+{
+ "level": "Level3",
+ "turns": 40,
+ "actions": [
+  {
+   "turn": 1,
+   "type": "tax",
+   "target": "Resident",
+   "value": 0.4
+  },
+  {
+   "turn": 1,
+   "type": "tax",
+   "target": "Business",
+   "value": 0.3
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "BusinessApplianceReplacementMandate"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "SolarRoofingMandate"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "WalkableCityInitiative"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/OceanPlotManager Variant",
+   "project": "SustainableFishery"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "YouthClimateSummit"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/OceanPlotManager Variant (1)",
+   "project": "CoralBed"
+  },
+  {
+   "turn": 1,
+   "type": "start",
+   "target": "City/Concrete/Concrete 1/PlotManager",
+   "project": "Garden"
+  },
+  {
+   "turn": 8,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "ElectricVehicleChargingStationRequirement"
+  },
+  {
+   "turn": 10,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "TourismImpactFee"
+  },
+  {
+   "turn": 10,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "EnergyEfficientLightingMandate"
+  },
+  {
+   "turn": 12,
+   "type": "start",
+   "target": "City/Concrete/Concrete 2/PlotManager",
+   "project": "PlasticRecovery"
+  },
+  {
+   "turn": 12,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "BikeLaneMandate"
+  },
+  {
+   "turn": 16,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "DietandNutritionEducationRequirement"
+  },
+  {
+   "turn": 18,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "ImprovedHomeInsulationMandate"
+  },
+  {
+   "turn": 20,
+   "type": "tax",
+   "target": "Resident",
+   "value": 0.8
+  },
+  {
+   "turn": 20,
+   "type": "tax",
+   "target": "Business",
+   "value": 0.7
+  },
+  {
+   "turn": 20,
+   "type": "start",
+   "target": "City/Concrete/Concrete Business/PlotManager",
+   "project": "BusinessApplianceReplacementCredit"
+  },
+  {
+   "turn": 20,
+   "type": "start",
+   "target": "City/Concrete/Concrete Government/PlotManager",
+   "project": "ElectricVehicleTaxCredit"
+  },
+  {
+   "turn": 20,
+   "type": "start",
+   "target": "City/Concrete/Concrete School/PlotManager",
+   "project": "Plant-BasedCafeteria"
+  },
+  {
+   "turn": 21,
+   "type": "start",
+   "target": "City/Concrete/Concrete 3/PlotManager",
+   "project": "GrassPark"
+  },
+  {
+   "turn": 25,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "ElectrificationIncentive"
+  },
+  {
+   "turn": 29,
+   "type": "start",
+   "target": "City/Concrete/Concrete Residential/PlotManager",
+   "project": "Low-FlowMandate"
+  },
+  {
+   "turn": 33,
+   "type": "start",
+   "target": "City/Concrete/Concrete 4/PlotManager",
+   "project": "WindEnergyPlant"
+  }
+ ]
+}
