@@ -1,9 +1,5 @@
 fileFormatVersion: 2
-<<<<<<<< HEAD:Assets/NPCSpawner.cs.meta
 guid: f6d8d5230d2ac334ab251c3284c5b5a0
-========
-guid: 7f731d7a43221dd43b3531a348ef70b4
->>>>>>>> master:Assets/Scripts/ButtonScripts.cs.meta
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2

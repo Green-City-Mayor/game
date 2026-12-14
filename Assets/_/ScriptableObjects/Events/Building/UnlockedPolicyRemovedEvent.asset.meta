@@ -1,12 +1,6 @@
 fileFormatVersion: 2
-<<<<<<<< HEAD:Assets/Scripts/Resources.meta
 guid: daa7925b4b2b2074792e43a50a4fa016
-folderAsset: yes
-DefaultImporter:
-========
-guid: f675e6ce2d1c9c347a8497273d06887c
 NativeFormatImporter:
->>>>>>>> Completed-Policy-List:Assets/ScriptableObjects/Events/UnlockedPolicyRemovedEvent.asset.meta
   externalObjects: {}
   mainObjectFileID: 11400000
   userData: 
